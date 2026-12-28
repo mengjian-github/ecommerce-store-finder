@@ -1,0 +1,16 @@
+{
+  "name": "Ecommerce Store Finder",
+  "short_name": "Ecommerce Store Finder",
+  "description": "Search a hand-checked directory of real online stores that show Shopify signals. Filter by category, compare up to three stores and export your shortlist as CSV.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#efede0",
+  "theme_color": "#efede0",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

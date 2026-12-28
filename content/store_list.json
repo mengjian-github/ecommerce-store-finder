@@ -1,0 +1,535 @@
+{
+  "title": "Shopify Store List – Ecommerce Store Finder",
+  "description": "Browse a free Shopify store list of 14 checked .com storefronts. Filter by category, compare three, save a local shortlist and export your CSV selection.",
+  "h1": "All Stores: search the Shopify store list",
+  "heroText": "Search this Shopify store list of 14 curated .com storefronts spanning apparel, home, coffee and beauty. Ecommerce Store Finder is free to use anonymously and keeps the directory records close at hand, so you can inspect real merchant sites without creating an account.",
+  "ctas": [
+    {
+      "label": "Search all stores above",
+      "href": "/shopify-store-list/",
+      "primary": true
+    },
+    {
+      "label": "Open the compact home finder",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Search, save and compare stores",
+      "body": "Use brand names, domain fragments, categories or product tags to narrow the directory. Matching is case insensitive, and active category filters combine with the search phrase to show only rows that satisfy both. If you followed a saved link from elsewhere, [jump back to the working store search](/shopify-store-list/#tool) before starting a fresh pass.",
+      "items": [
+        {
+          "title": "Readable result rows",
+          "body": "Each entry names the merchant, domain, category and product focus beside its platform label and source link. You can judge relevance from the record before opening the merchant's website."
+        },
+        {
+          "title": "A local store shortlist",
+          "body": "Saved rows stay available when you reload the page in the same browser. Remove individual entries whenever your research set changes, or use the clear action to empty the list."
+        },
+        {
+          "title": "Side-by-side shortlist review",
+          "body": "Choose up to three storefronts for comparison. Keeping the group small makes differences in category focus and merchandising angles easier to spot during one review session."
+        },
+        {
+          "title": "CSV export of your selection",
+          "body": "Export the current selection rather than a stale cached view. Columns are Store, Domain, Category, Product focus, Platform label, Source URL and Checked date."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Combine, reset or recover from zero",
+          "body": "Start with a broad phrase, then add a category choice to tighten the result. If the combination produces an accessible empty state, check the wording for spelling or overly narrow tag assumptions before removing one filter. Reset clears both the query and category selections so the complete directory returns. This is useful when a collaborative research session has left several constraints active and you want a clean starting point."
+        }
+      ]
+    },
+    {
+      "id": "worked-query",
+      "title": "Worked domain and tag examples",
+      "body": "These examples use the fields already in the table, so you can verify each output against a named row. They illustrate useful queries rather than promising that every partial word identifies a unique merchant.",
+      "steps": [
+        {
+          "title": "Find a domain whose spelling differs from its brand",
+          "body": "Input: enter bollandbranch in the search field without selecting a category. Expected output: Boll & Branch appears with domain www.bollandbranch.com, category Home and product focus for bedding and home textiles. Why this check matters: someone who remembers the web address but types spaces or punctuation differently can still start from the domain fragment. Verification: open the row's HTTPS source and confirm that the browser address bar shows the same merchant domain, not a lookalike marketplace seller. Limitation: a domain fragment proves only that our stored text contains those characters; it says nothing about ownership of other similar-looking addresses. Troubleshooting: if bollandbrunch returns nothing, correct the transposed letters or clear the query before choosing Home."
+        },
+        {
+          "title": "Use a product term to build a comparison pair",
+          "body": "Input: enter bedding and keep the category unselected. Expected output: Brooklinen and Boll & Branch match because bedding appears in their stored product descriptions. Verification: read the two rows side by side, then visit both linked storefronts to see how each organizes sheet sets, duvet covers or related textiles at the time of your visit. The difference to record is merchandising language on the live pages, not a new platform verdict. Limitation: another bedding seller is not disproved by absence from these two results; this seed simply covers a bounded sample. To inspect a broader home group afterwards, clear the phrase and apply the Home category, then return to the working store search above whenever you want to test a new phrase."
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "title": "Coverage by category",
+      "body": "The seed set contains three apparel stores, four home stores, three coffee stores and four beauty stores. Every entry is a public storefront on a .com domain whose page was checked on 2026-12-28.",
+      "items": [
+        {
+          "title": "Apparel and personal goods",
+          "body": "Allbirds, Gymshark and Tentree represent three apparel entries. Beauty coverage spans Glossier, Kylie Cosmetics, Rare Beauty and Beardbrand, with grooming and cosmetics sitting under one directory category."
+        },
+        {
+          "title": "Home assortment variety",
+          "body": "Home stores bring together bedding at Brooklinen and Boll & Branch, cleaning refills at Blueland, and washable rugs at Ruggable. These are home stores with distinct purchase considerations."
+        },
+        {
+          "title": "A bounded research sample",
+          "body": "Coverage is deliberately limited, not a census of every merchant on the platform. The table omits traffic, sales, country, email addresses and logos rather than guessing values that the seed check did not establish."
+        },
+        {
+          "title": "Start broad, then narrow",
+          "body": "The home page offers a compact starting point for a quick query, while this full directory suits a session where category context and the complete table matter."
+        }
+      ],
+      "table": {
+        "caption": "Seeded public storefronts checked on 2026-12-28",
+        "columns": [
+          "Store",
+          "Domain",
+          "Category",
+          "Product focus",
+          "Platform label",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Allbirds",
+              "www.allbirds.com",
+              "Apparel",
+              "Footwear and apparel",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "allbirds",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.allbirds.com/"
+          },
+          {
+            "cells": [
+              "Gymshark",
+              "www.gymshark.com",
+              "Apparel",
+              "Activewear",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "gymshark",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.gymshark.com/"
+          },
+          {
+            "cells": [
+              "Tentree",
+              "www.tentree.com",
+              "Apparel",
+              "Everyday apparel",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "tentree",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.tentree.com/"
+          },
+          {
+            "cells": [
+              "Brooklinen",
+              "www.brooklinen.com",
+              "Home",
+              "Bedding and bath textiles",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "brooklinen",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.brooklinen.com/"
+          },
+          {
+            "cells": [
+              "Boll & Branch",
+              "www.bollandbranch.com",
+              "Home",
+              "Bedding and home textiles",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "boll-and-branch",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.bollandbranch.com/"
+          },
+          {
+            "cells": [
+              "Blueland",
+              "www.blueland.com",
+              "Home",
+              "Cleaning products and refills",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "blueland",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.blueland.com/"
+          },
+          {
+            "cells": [
+              "Ruggable",
+              "ruggable.com",
+              "Home",
+              "Washable rugs",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "ruggable",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://ruggable.com/"
+          },
+          {
+            "cells": [
+              "Death Wish Coffee",
+              "www.deathwishcoffee.com",
+              "Coffee",
+              "Coffee beans and blends",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "death-wish-coffee",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.deathwishcoffee.com/"
+          },
+          {
+            "cells": [
+              "Stumptown Coffee Roasters",
+              "www.stumptowncoffee.com",
+              "Coffee",
+              "Roasted coffee and blends",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "stumptown-coffee",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.stumptowncoffee.com/"
+          },
+          {
+            "cells": [
+              "Intelligentsia Coffee",
+              "www.intelligentsia.com",
+              "Coffee",
+              "Specialty coffee",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "intelligentsia-coffee",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.intelligentsia.com/"
+          },
+          {
+            "cells": [
+              "Glossier",
+              "www.glossier.com",
+              "Beauty",
+              "Skin care and makeup",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "glossier",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.glossier.com/"
+          },
+          {
+            "cells": [
+              "Kylie Cosmetics",
+              "kyliecosmetics.com",
+              "Beauty",
+              "Cosmetics and lip products",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "kylie-cosmetics",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://kyliecosmetics.com/"
+          },
+          {
+            "cells": [
+              "Rare Beauty",
+              "www.rarebeauty.com",
+              "Beauty",
+              "Makeup and cosmetics",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "rare-beauty",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.rarebeauty.com/"
+          },
+          {
+            "cells": [
+              "Beardbrand",
+              "www.beardbrand.com",
+              "Beauty",
+              "Beard care and grooming",
+              "Likely Shopify",
+              "Open source"
+            ],
+            "status": "working",
+            "recordKey": "beardbrand",
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://www.beardbrand.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "signals",
+      "title": "What the platform label means",
+      "body": "Every row is labelled likely Shopify because the public storefront check observed Shopify signals. That wording describes evidence seen on the page, not a certification of the merchant's backend or a guarantee about its future setup.",
+      "items": [
+        {
+          "title": "Source and observation date stay attached",
+          "body": "A record's source URL points to the merchant's own HTTPS website. The observation date tells you when the directory checked that public page, which helps you weigh older findings."
+        },
+        {
+          "title": "Merchants can replatform",
+          "body": "An online store may migrate its platform, redesign its templates or remove third-party scripts after a check. Open the live storefront when your decision depends on its present technology."
+        },
+        {
+          "title": "Independent listings only",
+          "body": "A listing is an editorial directory entry, never a badge issued by Shopify or the merchant. Public brand names identify storefronts for comparison; they do not imply sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Compare positioning within categories",
+      "body": "Directory fields are most useful when they frame a question you can answer by visiting the merchants. Compare how shops describe assortments, organize product families and make their main offer legible to a first-time visitor.",
+      "items": [
+        {
+          "title": "Apparel: identity versus activity",
+          "body": "Gymshark leads with activewear associations, while Allbirds and Tentree invite a closer look at everyday clothing and material storytelling. Note which messages greet a new visitor first."
+        },
+        {
+          "title": "Home: routine versus refresh",
+          "body": "Brooklinen and Boll & Branch both sit in bedding, whereas Blueland centers on cleaning routines and Ruggable on rugs. Compare repeat-purchase logic and replacement language."
+        },
+        {
+          "title": "Coffee: blends and brand voice",
+          "body": "Death Wish Coffee, Stumptown Coffee Roasters and Intelligentsia all sell coffee, yet their category language and brand tone need not attract the same shopper. Read product naming closely."
+        },
+        {
+          "title": "Beauty: routines and niches",
+          "body": "Glossier spans skin care and makeup, Kylie Cosmetics and Rare Beauty emphasize cosmetics, and Beardbrand serves grooming. Separate broad beauty references from niche-specific ones."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Add a deeper store review when needed",
+          "body": "The directory gives you the shortlist and source link, not a full technical audit of each merchant. When a shortlisted domain deserves closer inspection, an optional external link offers a review path at store-analyzer.com. That destination is separate from Ecommerce Store Finder, so check what it requests and how it handles a domain before submitting information there."
+        }
+      ]
+    },
+    {
+      "id": "analysis-limits",
+      "title": "Separate observations from business metrics",
+      "body": "A storefront visit reveals what a merchant chooses to show publicly, not its conversion rate or order volume. Strong category labels, vivid product photography or prominent bundles are merchandising observations rather than evidence of profitability.",
+      "items": [
+        {
+          "title": "Check commercial terms live",
+          "body": "Shipping thresholds, return windows, subscription options and prices can change without notice. Read the merchant's current product and policy pages before citing them in a benchmark."
+        },
+        {
+          "title": "Avoid false traffic estimates",
+          "body": "Nothing in this directory estimates monthly visitors, revenue, market share or customer geography. If your report requires those figures, obtain them from a source that explicitly measures and dates them."
+        },
+        {
+          "title": "Keep research notes attributable",
+          "body": "Record the page URL and the date you read a claim alongside your own notes. That habit distinguishes what a store displayed during your review from what its domain showed during seed collection."
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "A repeatable store research session",
+      "body": "A practical session moves from a wide scan to a verified group of pages you can inspect directly. These worked checks also show how the search behaves when input changes.",
+      "steps": [
+        {
+          "title": "Test case handling with coffee",
+          "body": "Searching for coffee returns the coffee entries, and entering COFFEE in capitals returns the same matches because matching ignores letter case. An unfamiliar string with no matching brand, domain, category or product tag returns zero results and an empty-state message. Reset removes the active query and restores the full 14-store set, giving you a reliable baseline before a second research pass."
+        },
+        {
+          "title": "Use tags to cross a category boundary",
+          "body": "Product language can reveal parallels that a broad category hides. For example, a home textiles review might start with Brooklinen and Boll & Branch, then consider whether Ruggable's washable-rug focus belongs in the same report. Use a shared material, room or routine question to decide which rows belong together rather than assuming adjacent categories always compete."
+        },
+        {
+          "title": "Move from saved notes to the live sites",
+          "body": "Once you have narrowed the records, open the linked storefronts in a few browser tabs and compare them against the questions that prompted your search. Write down page-specific observations with the visit date, and discard candidates that do not match your market. If a row looks inaccurate or a domain no longer resolves, use the [contact form](/contact/) to send the store name, its listed domain and what you observed so the owner can review it."
+        },
+        {
+          "title": "Take only the useful columns into a report",
+          "body": "After exporting your selection, open the CSV in a spreadsheet and confirm that each row corresponds to a storefront you intended to keep. Add your own analysis in separate columns rather than overwriting the source domain or checked date, which make later verification much easier."
+        }
+      ]
+    },
+    {
+      "id": "privacy-and-policies",
+      "title": "Local processing and clear policies",
+      "body": "Directory searches run locally in your browser using the curated dataset. No AI service or paid external lookup is called to produce your matches, and no sign-in is required to browse or export.",
+      "items": [
+        {
+          "title": "Browser storage has limits",
+          "body": "Your shortlist belongs to this browser profile. Clearing site data or switching to another device can leave you without that local list, so export notes you need to keep elsewhere."
+        },
+        {
+          "title": "Read the site's policies",
+          "body": "The [privacy policy](/privacy/) explains data handling, the [cookie policy](/cookies/) covers browser storage, and the [terms of use](/terms/) set out acceptable use of the directory and its records."
+        },
+        {
+          "title": "External sites have their own rules",
+          "body": "Following a merchant link leaves Ecommerce Store Finder. Purchases, account questions and personal-data requests for a listed brand must go through that brand's own customer support channels."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Return to the store list",
+      "body": "Run a fresh search above and keep only the storefronts that answer your research question."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who runs Ecommerce Store Finder?",
+      "answer": "Ecommerce Store Finder is an independent site run by its owner. It has no affiliation, sponsorship or endorsement from Shopify or from any storefront named in the directory."
+    },
+    {
+      "question": "Does a likely Shopify label guarantee the store still uses Shopify?",
+      "answer": "No. The label records Shopify signals observed on the public storefront on 2026-12-28. A merchant can change platforms or themes later, so check the live website when current platform status is critical to your decision."
+    },
+    {
+      "question": "Why are there no store logos or traffic figures?",
+      "answer": "The directory was seeded from public storefront checks for identity, domain, category, product focus and platform signals. Store logos, visitor counts, sales estimates, countries and email addresses were not established by that seed check, so publishing invented or guessed values would make the records less trustworthy."
+    },
+    {
+      "question": "Will a saved shortlist follow me to another phone or laptop?",
+      "answer": "No. Shortlist saving is local to the browser where you save the entries. Another browser profile, a different device or cleared site data will not automatically carry that list over. Export a CSV before switching devices if you need a portable copy of your chosen rows."
+    },
+    {
+      "question": "Where do I report a storefront link that appears broken?",
+      "answer": "Send a message through the contact page at /contact/ and include the store name, the exact domain shown in the directory and the error you saw. Never include order details, passwords or payment information, because directory maintenance only needs to verify the public storefront record."
+    },
+    {
+      "question": "Can I use the directory on a narrow phone screen?",
+      "answer": "Yes. The directory and its research actions are designed to remain usable on narrow mobile layouts as well as desktop widths, including exporting a CSV from your selected rows. Opening a merchant's own website takes you to that store's separate mobile experience."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Ecommerce Store Finder",
+        "url": "https://ecommercestorefinder.com/shopify-store-list/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "isAccessibleForFree": true,
+        "author": {
+          "@type": "Organization",
+          "name": "Ecommerce Store Finder",
+          "url": "https://ecommercestorefinder.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Ecommerce Store Finder",
+          "url": "https://ecommercestorefinder.com/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ecommerce Store Finder",
+            "item": "https://ecommercestorefinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "All Stores",
+            "item": "https://ecommercestorefinder.com/shopify-store-list/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who runs Ecommerce Store Finder?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ecommerce Store Finder is an independent site run by its owner. It has no affiliation, sponsorship or endorsement from Shopify or from any storefront named in the directory."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a likely Shopify label guarantee the store still uses Shopify?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The label records Shopify signals observed on the public storefront on 2026-12-28. A merchant can change platforms or themes later, so check the live website when current platform status is critical to your decision."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why are there no store logos or traffic figures?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The directory was seeded from public storefront checks for identity, domain, category, product focus and platform signals. Store logos, visitor counts, sales estimates, countries and email addresses were not established by that seed check, so publishing invented or guessed values would make the records less trustworthy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will a saved shortlist follow me to another phone or laptop?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Shortlist saving is local to the browser where you save the entries. Another browser profile, a different device or cleared site data will not automatically carry that list over. Export a CSV before switching devices if you need a portable copy of your chosen rows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do I report a storefront link that appears broken?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send a message through the contact page and include the store name, the exact domain shown in the directory and the error you saw. Never include order details, passwords or payment information, because directory maintenance only needs to verify the public storefront record."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the directory on a narrow phone screen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The directory and its research actions are designed to remain usable on narrow mobile layouts as well as desktop widths, including exporting a CSV from your selected rows. Opening a merchant's own website takes you to that store's separate mobile experience."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

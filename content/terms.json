@@ -1,0 +1,46 @@
+{
+  "title": "Terms of Use – Ecommerce Store Finder",
+  "description": "How Ecommerce Store Finder may be used: a free research directory of public storefronts, provided as-is and independently run.",
+  "h1": "Terms of Use",
+  "heroText": "By using Ecommerce Store Finder you agree to the terms on this page. They are short on purpose: the site is a free research tool, run independently by its owner, with no affiliation, sponsorship or endorsement from any store it names or from Shopify.",
+  "ctas": [
+    {
+      "label": "Back to the store finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "You may search, filter and export the listings here for your own research at no cost and without an account. The stores in the directory are real public storefronts, checked by hand on 2026-12-28; each row carries the date it was last checked, and listings can change after that date. Store names and domains are used descriptively to identify the stores listed, which is not a claim of affiliation."
+    },
+    {
+      "id": "accuracy",
+      "title": "Accuracy and status of listings",
+      "body": "Listings are provided as-is. Where a row records a shopify signal, it is labelled likely, not confirmed, and the page says where the signal came from. A CSV export is a snapshot of your current selection, so an export made today can differ from the live directory tomorrow. No listing is advice, and nothing here is a recommendation to buy from or sell to any store named."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The site's owner is not liable for decisions made on the basis of the directory's contents, or for the content, products or practices of the stores it links to. Following a link leaves this site, and what you find there is that store's responsibility."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "These terms may be updated as the site grows. The version published on this page at the time you use the site is the one that applies."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ecommerce Store Finder",
+      "url": "https://ecommercestorefinder.com/"
+    },
+    "url": "https://ecommercestorefinder.com/terms/"
+  }
+}

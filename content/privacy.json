@@ -1,0 +1,41 @@
+{
+  "title": "Privacy Policy – Ecommerce Store Finder",
+  "description": "Ecommerce Store Finder needs no account and keeps no record of your searches. What your shortlist and CSV export contain, and where they stay.",
+  "h1": "Privacy Policy",
+  "heroText": "Ecommerce Store Finder is free to use without an account, and it is built so that nothing you do here has to reach us. Searching the store directory does not create a profile, and we do not sell or share visitor data because we do not collect any to sell.",
+  "ctas": [
+    {
+      "label": "Back to the store finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-do-not-collect",
+      "title": "What we do not collect",
+      "body": "No sign-up, no sign-in, and no form of tracking account: searches and filter choices are not recorded against a person, and the site runs without an AI service that would receive your queries. We ask for no name, email address or payment details."
+    },
+    {
+      "id": "data-you-create",
+      "title": "Data you create yourself",
+      "body": "Saving a store to your shortlist or using it to compare stores happens in your own browser. The saved rows, your filter state and the CSV export you download are held on your device and are gone when you clear your browser data. The exception is the contact form: a message you send through it is kept by the site so its owner can read and answer it."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "If the way this site handles data ever changes, this page will be updated to say so before the change goes live, and the date at the top of the page will move."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ecommerce Store Finder",
+      "url": "https://ecommercestorefinder.com/"
+    },
+    "url": "https://ecommercestorefinder.com/privacy/"
+  }
+}

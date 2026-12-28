@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28T18:54:14.714Z",
+  "assets": {
+    "/images/slots/check-on-phone.png": {
+      "path": "/images/slots/check-on-phone.png",
+      "width": 1880,
+      "height": 1059,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person's hand holding a smartphone with an orange case above a dark laptop keyboard, indoors near a window with sunlight on the arm.",
+      "subjectTags": [
+        "smartphone",
+        "hand",
+        "laptop",
+        "desk",
+        "daylight",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-28T18:54:14.714Z",
+      "sourceEtag": "49e37e18f08f52c7f3f74034752066f9"
+    },
+    "/images/slots/closing-band.png": {
+      "path": "/images/slots/closing-band.png",
+      "width": 1880,
+      "height": 1249,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Sunlit cafe interior with a wooden table, dark bench seating with blue cushions, pendant lamps, and large windows overlooking a street with faint signage.",
+      "subjectTags": [
+        "cafe",
+        "window",
+        "wooden-table",
+        "morning-light",
+        "interior",
+        "seating"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "atmospheric-background",
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-28T18:51:51.849Z",
+      "sourceEtag": "3282c8170c83b3ac9048919baeda6a01"
+    },
+    "/images/slots/contact-band.png": {
+      "path": "/images/slots/contact-band.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A hand resting near a clay mug on a white table beside an open laptop, a pen on stacked paper, and white earbuds in warm indoor light.",
+      "subjectTags": [
+        "mug",
+        "laptop",
+        "hand",
+        "desk",
+        "workspace",
+        "earbuds"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "atmospheric-background",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-28T18:54:14.714Z",
+      "sourceEtag": "e87cf7920279c13b72d6b0bf437e74c4"
+    },
+    "/images/slots/home-hero.png": {
+      "path": "/images/slots/home-hero.png",
+      "width": 1880,
+      "height": 1059,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Overhead view of hands typing on a laptop keyboard at a desk in daylight, with a smartphone in an orange case and a pen beside the laptop.",
+      "subjectTags": [
+        "hands",
+        "laptop",
+        "typing",
+        "desk",
+        "smartphone",
+        "daylight"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-28T18:51:51.849Z",
+      "sourceEtag": "ddafe6caf2f9269521ff6435fd9f436f"
+    },
+    "/images/slots/shortlist-pages.png": {
+      "path": "/images/slots/shortlist-pages.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Overhead view of a hand holding a pen over a laptop keyboard, with an open printed book and notebook resting on the person's lap.",
+      "subjectTags": [
+        "hand",
+        "pen",
+        "laptop",
+        "keyboard",
+        "book",
+        "notebook"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 84,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-28T18:54:14.714Z",
+      "sourceEtag": "6662496cbfb942edb1e52af9d5f8726a"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-28T18:54:14.714Z"
+  }
+}

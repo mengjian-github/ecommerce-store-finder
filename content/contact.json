@@ -1,0 +1,51 @@
+{
+  "title": "Contact Ecommerce Store Finder",
+  "description": "Report a wrong row, suggest a store for the directory, or ask about our data. One short form, read by the site's owner.",
+  "h1": "Contact Ecommerce Store Finder",
+  "heroText": "This site is run by one person, and the fastest way to reach them is the form below. Write in English, keep it short, and you will normally hear back within a few days. Use the message form on this page: it goes straight to the site's own mailbox, and no email address or phone number is published.",
+  "ctas": [
+    {
+      "label": "Search the store directory",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Browse all stores",
+      "href": "/shopify-store-list/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "report-a-row",
+      "title": "Report a wrong row",
+      "body": "A row in the store directory can go stale: a store redesigns, a domain changes hands, or a shopify signal no longer shows. If a listing looks wrong, tell us which brand or domain it is, what the row says now, and what you found instead. A link to the page you checked helps us fix it in one pass."
+    },
+    {
+      "id": "suggest-a-store",
+      "title": "Suggest a store",
+      "body": "We add stores by hand, one category at a time, and check each one before it joins the list. If you know an online store a merchant would want to study, send the brand name, the domain, and the category it belongs to — beauty stores and coffee stores are both categories readers ask for most. We check every suggestion ourselves; a submission does not guarantee a listing."
+    },
+    {
+      "id": "ask-about-the-data",
+      "title": "Ask about the data",
+      "body": "Questions about how listings are checked, why a store is marked as a likely Shopify store rather than a confirmed one, or what the date next to a row means are welcome. If you spot a shopify signal you believe is misleading, the report-a-row section above is the right place for it too."
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "This site lists public storefronts for research. We cannot sell or share store contact lists, provide a store's sales, traffic or supplier details, or approach a store on your behalf. Those requests are best directed to the store itself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Ecommerce Store Finder",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ecommerce Store Finder",
+      "url": "https://ecommercestorefinder.com/"
+    },
+    "url": "https://ecommercestorefinder.com/contact/"
+  }
+}

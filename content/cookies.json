@@ -1,0 +1,41 @@
+{
+  "title": "Cookie Policy – Ecommerce Store Finder",
+  "description": "Ecommerce Store Finder sets no tracking cookies. What your browser stores locally to keep your shortlist and how to clear it.",
+  "h1": "Cookie Policy",
+  "heroText": "This site sets no advertising or tracking cookies. There is no analytics script watching your visit and no third party following you between pages. The one thing kept between your visits is your own shortlist, and your browser holds it, on your device.",
+  "ctas": [
+    {
+      "label": "Back to the store finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-stored",
+      "title": "What your browser stores",
+      "body": "When you save a store to your shortlist or set a filter to compare stores, the choices are written to your browser's local storage under this site's name. Nothing in it identifies you: it holds only the store domains, categories and dates you selected. It never leaves your device, and no server reads it."
+    },
+    {
+      "id": "clearing-it",
+      "title": "Clearing it",
+      "body": "Clearing site data for ecommercestorefinder.com in your browser removes the shortlist completely, and the site rebuilds it from empty on your next visit. Deleting browsing history with site data included does the same. There is nothing to request or wait for: no copy exists anywhere else."
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "body": "If anything about what this site keeps is unclear, the message form on the contact page is the way to ask. Questions about the wider data practices behind it are answered on the privacy policy page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ecommerce Store Finder",
+      "url": "https://ecommercestorefinder.com/"
+    },
+    "url": "https://ecommercestorefinder.com/cookies/"
+  }
+}
