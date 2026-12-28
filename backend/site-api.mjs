@@ -2,6 +2,8 @@
 // POST /api/_site/contact writes the owner's D1 inbox table shipsite_contact_messages.
 // POST /api/_site/events accepts the kit's anonymous aggregate events with 204.
 
+import { fulfillStripeEvent } from "./stripe-fulfill.mjs";
+
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), {
     status,
@@ -56,6 +58,80 @@ export async function handleSiteApi(request, env) {
   if (path === "/api/_site/events") {
     if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
     return new Response(null, { status: 204 });
+  }
+
+  // ---- Payments (this site sells nothing yet: public sales are paused) ----
+  // GET /api/pay/status: whether checkout keys are bound and which mode a
+  // checkout would charge in. No keys bound -> every paid action stays off.
+  if (path === "/api/pay/status") {
+    const live = /^sk_live_|^rk_live_/.test(String(env && (env.STRIPE_SECRET_KEY || env.PAYMENT_SECRET_KEY) || ""));
+    const keysBound = Boolean(env && (env.STRIPE_SECRET_KEY || env.PAYMENT_SECRET_KEY));
+    return json({ keysBound, mode: keysBound ? (live ? "live" : "test") : "setup", project: env && env.SHIPSITE_PROJECT_ID ? env.SHIPSITE_PROJECT_ID : null, sales: "closed" });
+  }
+
+  // POST /api/pay/webhook: Stripe events only. The signature is verified
+  // here against STRIPE_WEBHOOK_SECRET; fulfillment itself is shared with
+  // the platform relay through fulfillStripeEvent.
+  if (path === "/api/pay/webhook") {
+    if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+    const secret = env && env.STRIPE_WEBHOOK_SECRET;
+    const payload = await request.text();
+    if (!secret) return json({ error: "webhook_not_configured" }, 503);
+    let ok = false;
+    try {
+      const sig = (request.headers.get("stripe-signature") || "").split(",").reduce((acc, part) => {
+        const eq = part.indexOf("=");
+        if (eq > 0) acc[part.slice(0, eq)] = part.slice(eq + 1);
+        return acc;
+      }, {});
+      const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+      const mac = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${sig.t || ""}.${payload}`));
+      const expected = Array.from(new Uint8Array(mac)).map((b) => b.toString(16).padStart(2, "0")).join("");
+      ok = Boolean(sig.v1) && sig.v1.length === expected.length && !expected.split("").some((c, i) => c !== sig.v1[i]);
+    } catch {
+      ok = false;
+    }
+    if (!ok) return json({ error: "invalid_signature" }, 400);
+    let event;
+    try {
+      event = JSON.parse(payload);
+    } catch {
+      return json({ error: "invalid_payload" }, 400);
+    }
+    try {
+      const granted = await fulfillStripeEvent(event, env);
+      if (granted === false) return json({ error: "fulfillment_failed" }, 500);
+      return json({ received: true });
+    } catch {
+      return json({ error: "fulfillment_failed" }, 500);
+    }
+  }
+
+  // GET /api/pay/plan: the visitor's current tier, free while sales are
+  // closed; an active entitlement from a subscription bought before the
+  // pause is still honoured.
+  if (path === "/api/pay/plan") {
+    let tier = "free";
+    const cookie = (request.headers.get("cookie") || "").match(/(?:^|;\s*)shipsite_session=([^;]+)/);
+    if (cookie && env && env.DB) {
+      try {
+        const token = decodeURIComponent(cookie[1].trim());
+        const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(token));
+        const tokenHash = Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+        const row = await env.DB.prepare("SELECT user_sub, expires_at FROM shipsite_sessions WHERE token_hash = ?").bind(tokenHash).first();
+        if (row && (!row.expires_at || new Date(row.expires_at).getTime() > Date.now()) && row.user_sub) {
+          const ent = await env.DB.prepare("SELECT tier FROM shipsite_entitlements WHERE user_sub = ? AND status = 'active' ORDER BY updated_at DESC LIMIT 1").bind(row.user_sub).first();
+          if (ent && ent.tier) tier = ent.tier;
+        }
+      } catch { /* no session or table: free */ }
+    }
+    return json({ paid: tier !== "free", plan: tier, sales: "closed" });
+  }
+
+  // Checkout and portal stay closed: public sales are paused for this site.
+  if (path === "/api/pay/checkout" || path === "/api/pay/portal") {
+    if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+    return json({ error: "sales_paused", detail: "purchases are not available on this site yet" }, 403);
   }
 
   if (path !== "/api/_site/contact") {

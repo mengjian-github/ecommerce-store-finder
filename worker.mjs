@@ -197,6 +197,10 @@ async function retainedStyle(request, response, env, ctx) {
 }
 
 import { handleSiteApi } from "./backend/site-api.mjs";
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { handleAuthFallback } from "./backend/auth-fallback.mjs";
+import { fulfillStripeEvent } from "./backend/stripe-fulfill.mjs";
 
 export default {
   async fetch(request, env, ctx) {
@@ -205,6 +209,20 @@ export default {
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     const isApi = new URL(request.url).pathname === "/api" || new URL(request.url).pathname.startsWith("/api/");
+    // Platform sign-in and payment-relay mounts: they own their /api/auth/*
+    // and /api/pay/relay routes while a bridge pair is bound, and return
+    // null when unbound so the site's own fallbacks and handlers run.
+    if (isApi) {
+      const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+      if (authResponse) return authResponse;
+      const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+      if (relayResponse) return relayResponse;
+      // Site fallbacks for the sign-in routes when the platform module is
+      // unbound: session me/logout stay live, unconfigured flows answer
+      // "sign-in unavailable" instead of a dead link.
+      const fallbackResponse = await handleAuthFallback(request, env);
+      if (fallbackResponse) return fallbackResponse;
+    }
     const rawResponse = isApi ? await handleSiteApi(request, env) : await env.ASSETS.fetch(request);
     const response = isApi ? rawResponse : await retainedStyle(request, rawResponse, env, ctx);
     const headers = new Headers(response.headers);
