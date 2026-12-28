@@ -6,9 +6,6 @@ import { siteConfig } from "@/lib/site-config";
 import type { SiteConfig } from "@/lib/site-config";
 import { menuLabel } from "@/lib/ui-strings";
 
-type NavLink = { label?: string; title?: string; href?: string; path?: string };
-type FooterGroup = { label?: string; title?: string; links?: NavLink[] };
-
 function BrandMark() {
   return (
     <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
@@ -21,13 +18,6 @@ function BrandMark() {
   );
 }
 
-function linkLabel(link: NavLink): string {
-  return String(link.label ?? link.title ?? "");
-}
-function linkHref(link: NavLink): string {
-  return String(link.href ?? link.path ?? "#");
-}
-
 function samePage(currentPath: string, href: string): boolean {
   const path = currentPath.replace(/\/index\.html$/, "");
   return path === href || (href !== "/" && path === `${href}/`) || (href === "/" && (path === "/" || path === ""));
@@ -36,25 +26,15 @@ function samePage(currentPath: string, href: string): boolean {
 export function SiteHeader({ config = siteConfig, currentPath }: { config?: SiteConfig; currentPath?: string }) {
   const pathname = usePathname() ?? "";
   const here = currentPath ?? pathname;
-  const cfg = config as unknown as {
-    nav?: NavLink[];
-    brandName?: string;
-    siteName?: string;
-    name?: string;
-    brandLogo?: string;
-  };
-  const nav = cfg.nav ?? [];
-  const links = nav.map((link) => {
-    const href = linkHref(link);
-    return (
-      <a key={href} href={href} aria-current={samePage(here, href) ? "page" : undefined}>
-        {linkLabel(link)}
-      </a>
-    );
-  });
-  const brandName = cfg.brandName ?? cfg.siteName ?? cfg.name ?? "Ecommerce Store Finder";
-  const logo = cfg.brandLogo
-    ? <img src={cfg.brandLogo} alt="" width={32} height={32} className="brand-logo" />
+  const nav = config.nav;
+  const links = nav.map((link) => (
+    <a key={link.href} href={link.href} aria-current={samePage(here, link.href) ? "page" : undefined}>
+      {link.label}
+    </a>
+  ));
+  const brandName = config.brandName;
+  const logo = config.brandLogo
+    ? <img src={config.brandLogo} alt="" width={32} height={32} className="brand-logo" />
     : <BrandMark />;
   return (
     <Header
@@ -67,15 +47,8 @@ export function SiteHeader({ config = siteConfig, currentPath }: { config?: Site
 }
 
 export function SiteFooter({ config = siteConfig }: { config?: SiteConfig }) {
-  const cfg = config as unknown as {
-    footerGroups?: FooterGroup[];
-    footerNote?: string;
-    brandName?: string;
-    siteName?: string;
-    name?: string;
-  };
-  const groups = cfg.footerGroups ?? [];
-  const brandName = cfg.brandName ?? cfg.siteName ?? cfg.name ?? "Ecommerce Store Finder";
+  const groups = config.footerGroups ?? [];
+  const brandName = config.brandName;
   return (
     <Footer
       className="site-footer"
@@ -87,22 +60,19 @@ export function SiteFooter({ config = siteConfig }: { config?: SiteConfig }) {
             </span>
             <span>{brandName}</span>
           </p>
-          {cfg.footerNote ? <p className="site-footer-note">{cfg.footerNote}</p> : null}
+          {config.footerNote ? <p className="site-footer-note">{config.footerNote}</p> : null}
         </>
       }
     >
-      {groups.map((group, index) => (
-        <div className="site-footer-group" key={String(group.label ?? group.title ?? index)}>
-          <p className="site-footer-title">{String(group.label ?? group.title ?? "")}</p>
+      {groups.map((group) => (
+        <div className="site-footer-group" key={group.title}>
+          <p className="site-footer-title">{group.title}</p>
           <ul>
-            {(group.links ?? []).map((link) => {
-              const href = linkHref(link);
-              return (
-                <li key={href}>
-                  <a href={href}>{linkLabel(link)}</a>
-                </li>
-              );
-            })}
+            {group.links.map((link) => (
+              <li key={link.href}>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))}
           </ul>
         </div>
       ))}
