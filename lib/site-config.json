@@ -6,485 +6,320 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Ecommerce Store Finder – Search Real Online Stores Free",
-    "description": "Search a curated directory of online stores by name, category or product. Check each store's platform signal, save and compare a shortlist, export CSV — free, no sign-up.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Store Finder",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:9f8066f720fffb42eab97332dcb92d0f3a015fa91e157b6917cf97b60ef9620f",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/shopify-store-list/",
-    "contentKey": "store_list",
-    "title": "Shopify Store List – Ecommerce Store Finder",
-    "description": "Browse a free Shopify store list of 14 checked .com storefronts. Filter by category, compare three, save a local shortlist and export your CSV selection.",
-    "index": true,
-    "canonical": "/shopify-store-list/",
-    "navLabel": "All Stores",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/shopify-store-list/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ca54f4ae7a13fb392fe275e5428fd3443e7fe9fba1817765b0fde4b4347b17b8",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:65c0ca1d9f7b42fbaffd90e7b8d9982a6617cce1205b1bdffbf1c37a9e875257",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Ecommerce Store Finder",
-    "description": "Report a wrong row, suggest a store for the directory, or ask about our data. One short form, read by the site's owner.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "dd35b821b2909758552e5508a31f7f4832d57f52f15f5ce9ad7a8945f7dfac75",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:acbafdddb34c048da5532973e4191d2319b2f8e7f45edb040cf2b6b4dd974855",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy – Ecommerce Store Finder",
-    "description": "Ecommerce Store Finder needs no account and keeps no record of your searches. What your shortlist and CSV export contain, and where they stay.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "9639597f2c7151daffc11663aaad3d07b7fc8e66ad2c5ed81486057ed25f5c8e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:79b878a7891866a6e43fdebc91c8085da1af4d52f06ce185132e0e2f0bfd858e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use – Ecommerce Store Finder",
-    "description": "How Ecommerce Store Finder may be used: a free research directory of public storefronts, provided as-is and independently run.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "146515fa93df5d4c10b601ccded299ba18da7d83c4ce79f6bb384376bd7fe998",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:425d75a8de518757eda203d56ea8247e20e90f07e421386baf62e9455889dab6",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy – Ecommerce Store Finder",
-    "description": "Ecommerce Store Finder sets no tracking cookies. What your browser stores locally to keep your shortlist and how to clear it.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy – Ecommerce Store Finder",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3dbe4a5ffad82cfc588f25d3358866f93ae97cb8911dfab07301325d4784cc12",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b8922cd8f46daec9e503e8788f8443e7975b3ca3c3957fe56fef3c1dc2b08262",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Ecommerce Store Finder – Search Real Online Stores Free",
+      "description": "Search a curated directory of online stores by name, category or product. Check each store's platform signal, save and compare a shortlist, export CSV — free, no sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Store Finder",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:9f8066f720fffb42eab97332dcb92d0f3a015fa91e157b6917cf97b60ef9620f",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/shopify-store-list/",
+      "contentKey": "store_list",
+      "title": "Shopify Store List – Ecommerce Store Finder",
+      "description": "Browse a free Shopify store list of 14 checked .com storefronts. Filter by category, compare three, save a local shortlist and export your CSV selection.",
+      "index": true,
+      "canonical": "/shopify-store-list/",
+      "navLabel": "All Stores",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/shopify-store-list/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ca54f4ae7a13fb392fe275e5428fd3443e7fe9fba1817765b0fde4b4347b17b8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:65c0ca1d9f7b42fbaffd90e7b8d9982a6617cce1205b1bdffbf1c37a9e875257",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Ecommerce Store Finder",
+      "description": "Report a wrong row, suggest a store for the directory, or ask about our data. One short form, read by the site's owner.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "dd35b821b2909758552e5508a31f7f4832d57f52f15f5ce9ad7a8945f7dfac75",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:acbafdddb34c048da5532973e4191d2319b2f8e7f45edb040cf2b6b4dd974855",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Ecommerce Store Finder",
+      "description": "Ecommerce Store Finder needs no account and keeps no record of your searches. What your shortlist and CSV export contain, and where they stay.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9639597f2c7151daffc11663aaad3d07b7fc8e66ad2c5ed81486057ed25f5c8e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:79b878a7891866a6e43fdebc91c8085da1af4d52f06ce185132e0e2f0bfd858e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use – Ecommerce Store Finder",
+      "description": "How Ecommerce Store Finder may be used: a free research directory of public storefronts, provided as-is and independently run.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "146515fa93df5d4c10b601ccded299ba18da7d83c4ce79f6bb384376bd7fe998",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:425d75a8de518757eda203d56ea8247e20e90f07e421386baf62e9455889dab6",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy – Ecommerce Store Finder",
+      "description": "Ecommerce Store Finder sets no tracking cookies. What your browser stores locally to keep your shortlist and how to clear it.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy – Ecommerce Store Finder",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3dbe4a5ffad82cfc588f25d3358866f93ae97cb8911dfab07301325d4784cc12",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b8922cd8f46daec9e503e8788f8443e7975b3ca3c3957fe56fef3c1dc2b08262",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    }
+  ],
   "nav": [
-  {
-    "label": "Store Finder",
-    "href": "/"
-  },
-  {
-    "label": "All Stores",
-    "href": "/shopify-store-list/"
-  }
-],
+    {
+      "label": "Store Finder",
+      "href": "/"
+    },
+    {
+      "label": "All Stores",
+      "href": "/shopify-store-list/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#efede0",
-  "surface": "#fdfcf7",
-  "text": "#14201b",
-  "accent": "#0f4a31",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "opening",
-    "coverage-14",
-    "how-we-flag",
-    "worked-example",
-    "shortlist",
-    "how-it-compares",
-    "who-this-is-for",
-    "how-it-protects",
-    "limits",
-    "benchmarking",
-    "options",
-    "faq"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.45,
-  "headingWeight": 400,
-  "headingCase": "none",
-  "contentMeasure": 66,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#efede0",
     "surface": "#fdfcf7",
     "text": "#14201b",
     "accent": "#0f4a31",
-    "secondary": "#9a3b52",
-    "gradient": {
-      "angle": 150,
-      "from": "#d4d9cb",
-      "to": "#acbcac"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "opening",
+      "coverage-14",
+      "how-we-flag",
+      "worked-example",
+      "shortlist",
+      "how-it-compares",
+      "who-this-is-for",
+      "how-it-protects",
+      "limits",
+      "benchmarking",
+      "options",
+      "faq"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.45,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 66,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#efede0",
+      "surface": "#fdfcf7",
+      "text": "#14201b",
+      "accent": "#0f4a31",
+      "secondary": "#9a3b52",
+      "gradient": {
+        "angle": 150,
+        "from": "#d4d9cb",
+        "to": "#acbcac"
+      },
+      "font": "'Spline Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "headingFont": "'Young Serif', Georgia, 'Times New Roman', serif"
     },
-    "font": "'Spline Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
-    "headingFont": "'Young Serif', Georgia, 'Times New Roman', serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "tool": "",
-    "statusStrip": "",
-    "prose": "",
-    "cards": "",
-    "steps": "",
-    "table": "",
-    "faq": "",
-    "actions": "",
-    "media": "",
-    "input": "",
-    "select": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "statusStrip": "",
+      "prose": "",
+      "cards": "",
+      "steps": "",
+      "table": "",
+      "faq": "",
+      "actions": "",
+      "media": "",
+      "input": "",
+      "select": ""
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.2,0,0.1,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every row checked, dated and linked.",
-    "lede": "Search 14 hand-checked online stores by brand, domain or category, compare up to three, and export the shortlist as CSV with no account."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "深绿场上的常规左中右页眉：左端三条书脊印记与 'Ecommerce Store Finder' 字标，Store Fin"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.15
       },
-      {
-        "type": "stack",
-        "variant": "首屏深绿场：自页眉连续铺到工具底边，包住一行题名、整块象牙货架台与贴台底的活状态行；题名与工具之间不放任何字、徽标、图片",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "贴内容左缘的一行紧凑 Young Serif 象牙题名，字号 fluid 到 34px 上下，无导语、无眉标、无图片、无",
-            "label": "Ecommerce Store Finder: search real online stores",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "一整块象牙货架台横贯内容宽（#FDFCF7、2px #0F4A31 边、16px 圆角），内分两栏：左筛选轨（搜索框、四",
-            "source": "tool",
-            "capability": "store-directory-search"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "贴工作台底边的一行 role=status 活文本，只报短名单、对比与导出：'Shortlist empty · Com",
-            "source": "tool",
-            "label": "Shortlist empty · Compare 0 of 3"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "emphasis": "normal"
-      },
-      {
-        "type": "actions",
-        "variant": "工具正下方两条安静链接：'Open the full store list' 为带下划线的深绿加粗链接（不是实心按钮），"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "source": "coverage",
-                "emphasis": "normal"
-              },
-              {
-                "type": "media",
-                "variant": "栏宽编辑图版：3:2 裁切、无描边、10px 圆角；图注 14px 墨色小字置于图下，左缘与正文列对齐；图上不叠字，位于",
-                "source": "coverage"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "table",
-                "variant": "真实表格：表头下一条 2px 墨线，偶行 #E2DFCE 底，行等高，类别列前置 10px 类别色条，日期列等宽；手机重",
-                "source": "coverage",
-                "mobilePresentation": "cards"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "三步普通数字（与正文同字号、深绿），标题在上、一句在下；无框、无卡片，步间靠列隙分隔。",
-                "source": "how-we-flag"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "栏宽编辑图版：4:5 竖裁、10px 圆角、无描边，图注 14px 置于图下，左缘对齐本栏文字。",
-                "source": "how-we-flag"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "steps",
-        "variant": "三步试搜节拍，整组落在下压阶 #E2DFCE 的平涂色带上：普通数字、标题在上、说明在下，条目间距一致。",
-        "source": "worked-example"
-      },
-      {
-        "type": "cards",
-        "variant": "三条无框题文行横排三列：标题 20px Young Serif 在上、一句正文在下，左缘对齐。",
-        "source": "shortlist"
-      },
-      {
-        "type": "prose",
-        "source": "how-it-compares",
-        "emphasis": "normal"
-      },
-      {
-        "type": "cards",
-        "variant": "三条无框题文行两列排（第三条跨满），无框无底色。",
-        "source": "how-it-compares"
-      },
-      {
-        "type": "cards",
-        "variant": "两条无框题文行并排两列。",
-        "source": "who-this-is-for"
-      },
-      {
-        "type": "cards",
-        "variant": "三条无框题文行，整组落在下压阶 #E2DFCE 的平涂色带上，无描边。",
-        "source": "how-it-protects"
-      },
-      {
-        "type": "cards",
-        "variant": "四条无框题文行两列排，标题点在句首；'Export opened blank?' 一条后接一句操作提示，不做警告框。",
-        "source": "limits"
-      },
-      {
-        "type": "cards",
-        "variant": "四条类别对照题文行两列排，每条标题前各带 10px 类别色条（Apparel/Home/Coffee/Beauty）。",
-        "source": "benchmarking"
-      },
-      {
-        "type": "table",
-        "variant": "三列对照表，表头下一条 2px 墨线，偶行浅阶底，手机重排为带标签的行卡。",
-        "source": "options",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "cards",
-        "variant": "两条无框题文行并排。",
-        "source": "options"
-      },
-      {
-        "type": "faq",
-        "variant": "单列问上答下折叠披露，无框无底色无分割线，问题 Young Serif 20px，点击区 ≥44px。"
-      },
-      {
-        "type": "actions",
-        "variant": "收尾：深绿平涂带跨内容宽（底纹为 /images/slots/closing-band.png 的 ≤10% 叠印），带"
-      },
-      {
-        "type": "footer",
-        "variant": "深绿场页脚，象牙字：左列书脊印记、字标与 footer_note，右列 Directory / Trust 两组链接，逐"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0,0.1,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/shopify-store-list/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every row checked, dated and linked.",
+      "lede": "Search 14 hand-checked online stores by brand, domain or category, compare up to three, and export the shortlist as CSV with no account."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
         {
           "type": "nav",
-          "variant": "与首页同一页眉，'All Stores' 为当前页（象牙下划线标记）。"
+          "variant": "深绿场上的常规左中右页眉：左端三条书脊印记与 'Ecommerce Store Finder' 字标，Store Fin"
         },
         {
           "type": "stack",
-          "variant": "首屏深绿场：与首页同一块象牙工作台，但预设为 'All categories'、14 行全列、类别轨默认展开。",
+          "variant": "首屏深绿场：自页眉连续铺到工具底边，包住一行题名、整块象牙货架台与贴台底的活状态行；题名与工具之间不放任何字、徽标、图片",
           "children": [
             {
               "type": "hero",
-              "label": "All Stores: search the Shopify store list",
+              "variant": "贴内容左缘的一行紧凑 Young Serif 象牙题名，字号 fluid 到 34px 上下，无导语、无眉标、无图片、无",
+              "label": "Ecommerce Store Finder: search real online stores",
               "emphasis": "lead"
             },
             {
               "type": "tool",
-              "variant": "同一块象牙货架台，预设 category=All categories；左筛选轨四枚类别芯片全部未选、右面 14 行全列",
+              "variant": "一整块象牙货架台横贯内容宽（#FDFCF7、2px #0F4A31 边、16px 圆角），内分两栏：左筛选轨（搜索框、四",
               "source": "tool",
               "capability": "store-directory-search"
             },
             {
               "type": "statusStrip",
-              "variant": "贴工作台底边的 role=status 活文本，报短名单、对比与导出状态，不重复计数。",
-              "source": "tool"
+              "variant": "贴工作台底边的一行 role=status 活文本，只报短名单、对比与导出：'Shortlist empty · Com",
+              "source": "tool",
+              "label": "Shortlist empty · Compare 0 of 3"
             }
           ]
         },
@@ -494,7 +329,7 @@
         },
         {
           "type": "actions",
-          "variant": "两条安静下划线链接：'Search all stores above'（指向本页 #tool，深绿加粗）与 'Open"
+          "variant": "工具正下方两条安静链接：'Open the full store list' 为带下划线的深绿加粗链接（不是实心按钮），"
         },
         {
           "type": "row",
@@ -505,108 +340,13 @@
               "children": [
                 {
                   "type": "prose",
-                  "source": "tool",
-                  "emphasis": "normal"
-                },
-                {
-                  "type": "steps",
-                  "variant": "一条普通数字步骤，标题在上、说明在下。",
-                  "source": "tool"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "四条无框题文行两列排，说明两栏怎么用。",
-                  "source": "tool"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "worked-query",
-                  "emphasis": "normal"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "两步真实查询节拍（coffee 搜出 2 条、再搜 coffee shop 变 0 条），普通数字、标题在上、说明在下。",
-                  "source": "worked-query"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "variant": "完整 14 行静态表：表头下 2px 墨线，偶行 #E2DFCE，类别列前置 10px 类别色条，日期等宽；手机重排为带",
-          "source": "coverage",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "cards",
-          "variant": "四条无框题文行两列排。",
-          "source": "coverage"
-        },
-        {
-          "type": "cards",
-          "variant": "三条无框题文行，整组落在下压阶 #E2DFCE 的平涂色带上。",
-          "source": "signals"
-        },
-        {
-          "type": "prose",
-          "source": "comparisons",
-          "emphasis": "normal"
-        },
-        {
-          "type": "steps",
-          "variant": "一条普通数字步骤（Compare 怎么点），标题在上、说明在下。",
-          "source": "comparisons"
-        },
-        {
-          "type": "cards",
-          "variant": "四条对照题文行两列排，每条标题前带 10px 类别色条。",
-          "source": "comparisons"
-        },
-        {
-          "type": "cards",
-          "variant": "三条无框边界行，标题点在句首。",
-          "source": "analysis-limits"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "workflow",
+                  "source": "coverage",
                   "emphasis": "normal"
                 },
                 {
                   "type": "media",
-                  "variant": "栏宽编辑图版：4:3、10px 圆角、无描边，图注 14px 置于图下。",
-                  "source": "workflow"
+                  "variant": "栏宽编辑图版：3:2 裁切、无描边、10px 圆角；图注 14px 墨色小字置于图下，左缘与正文列对齐；图上不叠字，位于",
+                  "source": "coverage"
                 }
               ]
             },
@@ -615,63 +355,12 @@
               "span": 7,
               "children": [
                 {
-                  "type": "steps",
-                  "variant": "四步研究流程，普通数字、标题在上、说明在下。",
-                  "source": "workflow"
+                  "type": "table",
+                  "variant": "真实表格：表头下一条 2px 墨线，偶行 #E2DFCE 底，行等高，类别列前置 10px 类别色条，日期列等宽；手机重",
+                  "source": "coverage",
+                  "mobilePresentation": "cards"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "三条无框题文行，整组落在下压阶 #E2DFCE 色带上。",
-          "source": "privacy-and-policies"
-        },
-        {
-          "type": "prose",
-          "source": "closing",
-          "emphasis": "normal"
-        },
-        {
-          "type": "faq",
-          "variant": "单列问上答下折叠披露，无框无底色，问题 Young Serif 20px，点击区 ≥44px。"
-        },
-        {
-          "type": "actions",
-          "variant": "收尾深绿带，一条象牙下划线动词链接 'Search the store list' 指向本页 #tool。"
-        },
-        {
-          "type": "footer",
-          "variant": "与首页同一深绿页脚。"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "与首页同一页眉，'Contact' 为当前页。"
-        },
-        {
-          "type": "stack",
-          "variant": "象牙底开场：一行紧凑题名、一条 21:9 窄幅编辑带、一句导语；表单紧随其后。",
-          "children": [
-            {
-              "type": "hero",
-              "label": "Contact Ecommerce Store Finder",
-              "emphasis": "lead"
-            },
-            {
-              "type": "media",
-              "variant": "21:9 窄幅编辑带，宽 100%、手机约 160px、桌面约 240px，10px 圆角、无描边，图上不叠字。"
-            },
-            {
-              "type": "prose",
-              "emphasis": "normal"
             }
           ]
         },
@@ -680,836 +369,1170 @@
           "children": [
             {
               "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "三步普通数字（与正文同字号、深绿），标题在上、一句在下；无框、无卡片，步间靠列隙分隔。",
+                  "source": "how-we-flag"
+                }
+              ]
+            },
+            {
+              "type": "group",
               "span": 5,
               "children": [
                 {
-                  "type": "prose",
-                  "source": "report-a-row",
-                  "emphasis": "normal"
-                },
-                {
-                  "type": "prose",
-                  "source": "suggest-a-store",
-                  "emphasis": "normal"
-                },
-                {
-                  "type": "prose",
-                  "source": "ask-about-the-data",
-                  "emphasis": "normal"
-                },
-                {
-                  "type": "prose",
-                  "source": "what-we-cannot-help-with",
-                  "emphasis": "quiet"
+                  "type": "media",
+                  "variant": "栏宽编辑图版：4:5 竖裁、10px 圆角、无描边，图注 14px 置于图下，左缘对齐本栏文字。",
+                  "source": "how-we-flag"
                 }
               ]
             }
           ]
         },
         {
+          "type": "steps",
+          "variant": "三步试搜节拍，整组落在下压阶 #E2DFCE 的平涂色带上：普通数字、标题在上、说明在下，条目间距一致。",
+          "source": "worked-example"
+        },
+        {
+          "type": "cards",
+          "variant": "三条无框题文行横排三列：标题 20px Young Serif 在上、一句正文在下，左缘对齐。",
+          "source": "shortlist"
+        },
+        {
+          "type": "prose",
+          "source": "how-it-compares",
+          "emphasis": "normal"
+        },
+        {
+          "type": "cards",
+          "variant": "三条无框题文行两列排（第三条跨满），无框无底色。",
+          "source": "how-it-compares"
+        },
+        {
+          "type": "cards",
+          "variant": "两条无框题文行并排两列。",
+          "source": "who-this-is-for"
+        },
+        {
+          "type": "cards",
+          "variant": "三条无框题文行，整组落在下压阶 #E2DFCE 的平涂色带上，无描边。",
+          "source": "how-it-protects"
+        },
+        {
+          "type": "cards",
+          "variant": "四条无框题文行两列排，标题点在句首；'Export opened blank?' 一条后接一句操作提示，不做警告框。",
+          "source": "limits"
+        },
+        {
+          "type": "cards",
+          "variant": "四条类别对照题文行两列排，每条标题前各带 10px 类别色条（Apparel/Home/Coffee/Beauty）。",
+          "source": "benchmarking"
+        },
+        {
+          "type": "table",
+          "variant": "三列对照表，表头下一条 2px 墨线，偶行浅阶底，手机重排为带标签的行卡。",
+          "source": "options",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "cards",
+          "variant": "两条无框题文行并排。",
+          "source": "options"
+        },
+        {
+          "type": "faq",
+          "variant": "单列问上答下折叠披露，无框无底色无分割线，问题 Young Serif 20px，点击区 ≥44px。"
+        },
+        {
           "type": "actions",
-          "variant": "两条安静下划线链接：'Search the store directory'（深绿加粗，指向 /）与 'Browse a"
+          "variant": "收尾：深绿平涂带跨内容宽（底纹为 /images/slots/closing-band.png 的 ≤10% 叠印），带"
         },
         {
           "type": "footer",
-          "variant": "与首页同一深绿页脚。"
+          "variant": "深绿场页脚，象牙字：左列书脊印记、字标与 footer_note，右列 Directory / Trust 两组链接，逐"
         }
       ]
     }
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深绿短题带：一行象牙题名与一句导语，紧接象牙正文。",
-          "children": [
-            {
-              "type": "hero",
-              "label": "Privacy Policy",
-              "emphasis": "lead"
-            },
-            {
-              "type": "prose",
-              "emphasis": "normal"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "what-we-do-not-collect",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "data-you-create",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "changes",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "actions",
-          "variant": "一条安静下划线链接 'Back to the store finder'（指向 /）。"
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/shopify-store-list/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与首页同一页眉，'All Stores' 为当前页（象牙下划线标记）。"
+          },
+          {
+            "type": "stack",
+            "variant": "首屏深绿场：与首页同一块象牙工作台，但预设为 'All categories'、14 行全列、类别轨默认展开。",
+            "children": [
+              {
+                "type": "hero",
+                "label": "All Stores: search the Shopify store list",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "同一块象牙货架台，预设 category=All categories；左筛选轨四枚类别芯片全部未选、右面 14 行全列",
+                "source": "tool",
+                "capability": "store-directory-search"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "贴工作台底边的 role=status 活文本，报短名单、对比与导出状态，不重复计数。",
+                "source": "tool"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "emphasis": "normal"
+          },
+          {
+            "type": "actions",
+            "variant": "两条安静下划线链接：'Search all stores above'（指向本页 #tool，深绿加粗）与 'Open"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "tool",
+                    "emphasis": "normal"
+                  },
+                  {
+                    "type": "steps",
+                    "variant": "一条普通数字步骤，标题在上、说明在下。",
+                    "source": "tool"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四条无框题文行两列排，说明两栏怎么用。",
+                    "source": "tool"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "worked-query",
+                    "emphasis": "normal"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "两步真实查询节拍（coffee 搜出 2 条、再搜 coffee shop 变 0 条），普通数字、标题在上、说明在下。",
+                    "source": "worked-query"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "完整 14 行静态表：表头下 2px 墨线，偶行 #E2DFCE，类别列前置 10px 类别色条，日期等宽；手机重排为带",
+            "source": "coverage",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "variant": "四条无框题文行两列排。",
+            "source": "coverage"
+          },
+          {
+            "type": "cards",
+            "variant": "三条无框题文行，整组落在下压阶 #E2DFCE 的平涂色带上。",
+            "source": "signals"
+          },
+          {
+            "type": "prose",
+            "source": "comparisons",
+            "emphasis": "normal"
+          },
+          {
+            "type": "steps",
+            "variant": "一条普通数字步骤（Compare 怎么点），标题在上、说明在下。",
+            "source": "comparisons"
+          },
+          {
+            "type": "cards",
+            "variant": "四条对照题文行两列排，每条标题前带 10px 类别色条。",
+            "source": "comparisons"
+          },
+          {
+            "type": "cards",
+            "variant": "三条无框边界行，标题点在句首。",
+            "source": "analysis-limits"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "workflow",
+                    "emphasis": "normal"
+                  },
+                  {
+                    "type": "media",
+                    "variant": "栏宽编辑图版：4:3、10px 圆角、无描边，图注 14px 置于图下。",
+                    "source": "workflow"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "四步研究流程，普通数字、标题在上、说明在下。",
+                    "source": "workflow"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "三条无框题文行，整组落在下压阶 #E2DFCE 色带上。",
+            "source": "privacy-and-policies"
+          },
+          {
+            "type": "prose",
+            "source": "closing",
+            "emphasis": "normal"
+          },
+          {
+            "type": "faq",
+            "variant": "单列问上答下折叠披露，无框无底色，问题 Young Serif 20px，点击区 ≥44px。"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾深绿带，一条象牙下划线动词链接 'Search the store list' 指向本页 #tool。"
+          },
+          {
+            "type": "footer",
+            "variant": "与首页同一深绿页脚。"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "与首页同一页眉，'Contact' 为当前页。"
+          },
+          {
+            "type": "stack",
+            "variant": "象牙底开场：一行紧凑题名、一条 21:9 窄幅编辑带、一句导语；表单紧随其后。",
+            "children": [
+              {
+                "type": "hero",
+                "label": "Contact Ecommerce Store Finder",
+                "emphasis": "lead"
+              },
+              {
+                "type": "media",
+                "variant": "21:9 窄幅编辑带，宽 100%、手机约 160px、桌面约 240px，10px 圆角、无描边，图上不叠字。"
+              },
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "report-a-row",
+                    "emphasis": "normal"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "suggest-a-store",
+                    "emphasis": "normal"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "ask-about-the-data",
+                    "emphasis": "normal"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "what-we-cannot-help-with",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "两条安静下划线链接：'Search the store directory'（深绿加粗，指向 /）与 'Browse a"
+          },
+          {
+            "type": "footer",
+            "variant": "与首页同一深绿页脚。"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深绿短题带：一行象牙题名与一句导语，紧接象牙正文。",
+            "children": [
+              {
+                "type": "hero",
+                "label": "Privacy Policy",
+                "emphasis": "lead"
+              },
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "what-we-do-not-collect",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "data-you-create",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "changes",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "actions",
+            "variant": "一条安静下划线链接 'Back to the store finder'（指向 /）。"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深绿短题带：一行象牙题名与一句导语。",
+            "children": [
+              {
+                "type": "hero",
+                "label": "Terms of Use",
+                "emphasis": "lead"
+              },
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "using-the-site",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "accuracy",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "liability",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "changes",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "actions",
+            "variant": "一条安静下划线链接 'Back to the store finder'（指向 /）。"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深绿短题带：一行象牙题名与一句导语。",
+            "children": [
+              {
+                "type": "hero",
+                "label": "Cookie Policy",
+                "emphasis": "lead"
+              },
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "what-is-stored",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "clearing-it",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "questions",
+            "emphasis": "normal"
+          },
+          {
+            "type": "actions",
+            "variant": "一条安静下划线链接 'Back to the store finder'（指向 /）。"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深绿短题带：一行象牙题名与一句导语。",
-          "children": [
-            {
-              "type": "hero",
-              "label": "Terms of Use",
-              "emphasis": "lead"
-            },
-            {
-              "type": "prose",
-              "emphasis": "normal"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "using-the-site",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "accuracy",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "liability",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "changes",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "actions",
-          "variant": "一条安静下划线链接 'Back to the store finder'（指向 /）。"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深绿短题带：一行象牙题名与一句导语。",
-          "children": [
-            {
-              "type": "hero",
-              "label": "Cookie Policy",
-              "emphasis": "lead"
-            },
-            {
-              "type": "prose",
-              "emphasis": "normal"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "what-is-stored",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "clearing-it",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "questions",
-          "emphasis": "normal"
-        },
-        {
-          "type": "actions",
-          "variant": "一条安静下划线链接 'Back to the store finder'（指向 /）。"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
   "capabilities": [
-  {
-    "id": "store-directory-search",
-    "title": "Search, shortlist and export the store directory",
-    "summary": "在浏览器内搜索、按类目筛选 14 家人工核对的商店行，维护本地短名单、最多 3 家并排对比，并把当前选择导出成 CSV。",
-    "operation": "dataset-query",
-    "params": {
-      "source": "coverage",
-      "pageSize": 14,
-      "searchColumns": [
-        "0",
-        "1",
-        "2",
-        "3"
+    {
+      "id": "store-directory-search",
+      "title": "Search, shortlist and export the store directory",
+      "summary": "在浏览器内搜索、按类目筛选 14 家人工核对的商店行，维护本地短名单、最多 3 家并排对比，并把当前选择导出成 CSV。",
+      "operation": "dataset-query",
+      "params": {
+        "source": "coverage",
+        "pageSize": 14,
+        "searchColumns": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "statusFilter": true
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "搜索、筛选、短名单与 CSV 导出都在本浏览器内完成；查询词不发送给本站或任何第三方，也不需要账户。",
+      "inputs": [
+        {
+          "id": "query",
+          "kind": "text",
+          "label": "Search brands, domains, categories or product tags",
+          "placeholder": "coffee, bollandbranch, apparel…"
+        }
       ],
-      "statusFilter": true
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "搜索、筛选、短名单与 CSV 导出都在本浏览器内完成；查询词不发送给本站或任何第三方，也不需要账户。",
-    "inputs": [
-      {
-        "id": "query",
-        "kind": "text",
-        "label": "Search brands, domains, categories or product tags",
-        "placeholder": "coffee, bollandbranch, apparel…"
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "Matching stores, with a live count above the rows"
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Matching stores, with a live count above the rows"
+        },
+        {
+          "kind": "file",
+          "label": "Shortlist CSV",
+          "downloadName": "store-shortlist.csv",
+          "mimeType": "text/csv"
+        }
+      ],
+      "states": {
+        "idle": "14 行全部列出，计数读作 '14 stores'，Export CSV 导出全部；状态行读作 'Shortlist empty · Compare 0 of",
+        "working": "筛选是同步的：每次按键后计数与行立即更新，状态行以 polite 方式播报新计数，不阻塞、不弹窗。",
+        "success": "输入 coffee 后剩 3 行，计数读作 '3 stores'；导出写出当前选择（或已存短名单）的七列：Store, Domain, Category, Pr",
+        "error": "下载被浏览器拦截或本地存储在无痕模式下不可用：状态行写 'Export failed in this browser — copy the rows from the table instead' 或 'This browser block",
+        "empty": "零命中：计数读作 '0 stores'，空态点名当前查询并给 Reset；Export CSV 变为未就绪，标签写 'Export CSV — no rows match'。"
       },
-      {
-        "kind": "file",
-        "label": "Shortlist CSV",
-        "downloadName": "store-shortlist.csv",
-        "mimeType": "text/csv"
-      }
-    ],
-    "states": {
-      "idle": "14 行全部列出，计数读作 '14 stores'，Export CSV 导出全部；状态行读作 'Shortlist empty · Compare 0 of",
-      "working": "筛选是同步的：每次按键后计数与行立即更新，状态行以 polite 方式播报新计数，不阻塞、不弹窗。",
-      "success": "输入 coffee 后剩 3 行，计数读作 '3 stores'；导出写出当前选择（或已存短名单）的七列：Store, Domain, Category, Pr",
-      "error": "下载被浏览器拦截或本地存储在无痕模式下不可用：状态行写 'Export failed in this browser — copy the rows from the table instead' 或 'This browser block",
-      "empty": "零命中：计数读作 '0 stores'，空态点名当前查询并给 Reset；Export CSV 变为未就绪，标签写 'Export CSV — no rows match'。"
-    },
-    "validation": [
-      {
-        "id": "query-match",
-        "rule": "查询词先 trim，再对店名、域名、类目和商品重点四列做大小写不敏感匹配。",
-        "message": "Matching ignores letter case and surrounding spaces."
+      "validation": [
+        {
+          "id": "query-match",
+          "rule": "查询词先 trim，再对店名、域名、类目和商品重点四列做大小写不敏感匹配。",
+          "message": "Matching ignores letter case and surrounding spaces."
+        },
+        {
+          "id": "compare-limit",
+          "rule": "对比组最多 3 家；第 4 家无法加入，按钮不可用，状态行写 'Compare holds three stores'。",
+          "message": "Compare holds three stores at a time."
+        }
+      ],
+      "limits": {
+        "notes": "14 行数据随页面内嵌，任何请求都不离开浏览器；匹配只在 coverage 一节的行上运行。"
       },
-      {
-        "id": "compare-limit",
-        "rule": "对比组最多 3 家；第 4 家无法加入，按钮不可用，状态行写 'Compare holds three stores'。",
-        "message": "Compare holds three stores at a time."
-      }
-    ],
-    "limits": {
-      "notes": "14 行数据随页面内嵌，任何请求都不离开浏览器；匹配只在 coverage 一节的行上运行。"
-    },
-    "telemetry": [
-      "task-start",
-      "task-complete",
-      "shortlist-save",
-      "compare-use",
-      "export",
-      "outbound-click"
-    ]
-  }
-],
+      "telemetry": [
+        "task-start",
+        "task-complete",
+        "shortlist-save",
+        "compare-use",
+        "export",
+        "outbound-click"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["dataset-query"],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "dataset-query"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "b7a5d74cda26c48d2b421a7dff4e61853364c38d1136dfa84cae0051245b6ae1",
   "assetPlan": [
-  {
-    "path": "/images/slots/home-hero.png",
-    "subject": "Hands typing on a laptop at a wooden desk in daylight, an open notebook and a pen beside it",
-    "purpose": "",
-    "alt": "Hands typing on a laptop while researching online storefronts",
-    "source": "https://images.pexels.com/photos/7054536/pexels-photo-7054536.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/hands-on-a-laptop-7054536/",
-    "license": "pexels-license",
-    "attribution": "Kindel Media via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "coverage",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": "",
-    "caption": "A shortlist you can check store by store, not a list you have to trust."
-  },
-  {
-    "path": "/images/slots/check-on-phone.png",
-    "subject": "A hand holding a smartphone near a window in daylight, thumb on the screen turned away from the camera",
-    "purpose": "",
-    "alt": "A hand holding a smartphone in daylight while a store's public page is opened for a check",
-    "source": "https://images.pexels.com/photos/7054501/pexels-photo-7054501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-using-a-cell-phone-in-front-of-a-laptop-7054501/",
-    "license": "pexels-license",
-    "attribution": "Kindel Media via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "how-we-flag",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": "",
-    "caption": "The check happens on the store's own public page, on the date printed beside it."
-  },
-  {
-    "path": "/images/slots/shortlist-pages.png",
-    "subject": "A hand with a pen resting on a printed page on a wooden table, a laptop corner and a cup at the top of the frame",
-    "purpose": "",
-    "alt": "A hand marking a printed research page beside a laptop on a wooden table",
-    "source": "https://images.pexels.com/photos/6632623/pexels-photo-6632623.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-hand-on-a-laptop-6632623/",
-    "license": "pexels-license",
-    "attribution": "kaboompics via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/shopify-store-list/",
-    "sectionId": "workflow",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": "",
-    "caption": "Notes taken beside the live storefronts, on the day they were read."
-  },
-  {
-    "path": "/images/slots/contact-band.png",
-    "subject": "A laptop open on a kitchen table in morning light with a mug and a hand resting on the keyboard",
-    "purpose": "",
-    "alt": "A laptop and a mug on a table in morning light, a hand resting on the keyboard",
-    "source": "https://images.pexels.com/photos/8473792/pexels-photo-8473792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-mug-8473792/",
-    "license": "pexels-license",
-    "attribution": "Cup of Couple via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/contact/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": ""
-  },
-  {
-    "path": "/images/slots/closing-band.png",
-    "subject": "Morning sunlight falling across an empty wooden table by a window",
-    "purpose": "",
-    "alt": "Morning light falling across an empty wooden table by a window",
-    "source": "https://images.pexels.com/photos/18405036/pexels-photo-18405036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/sunlight-over-cafe-interior-18405036/",
-    "license": "pexels-license",
-    "attribution": "Dũng Phạm via Pexels",
-    "kind": "decorative",
-    "role": "atmospheric-background",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": ""
-  },
-  {
-    "path": "/images/entities/allbirds.svg",
-    "subject": "Allbirds",
-    "purpose": "",
-    "alt": "Allbirds",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "allbirds",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/gymshark.svg",
-    "subject": "Gymshark",
-    "purpose": "",
-    "alt": "Gymshark",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "gymshark",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tentree.svg",
-    "subject": "Tentree",
-    "purpose": "",
-    "alt": "Tentree",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tentree",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/brooklinen.svg",
-    "subject": "Brooklinen",
-    "purpose": "",
-    "alt": "Brooklinen",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "brooklinen",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/bollandbranch.svg",
-    "subject": "Boll & Branch",
-    "purpose": "",
-    "alt": "Boll & Branch",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "bollandbranch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/blueland.svg",
-    "subject": "Blueland",
-    "purpose": "",
-    "alt": "Blueland",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "blueland",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/ruggable.svg",
-    "subject": "Ruggable",
-    "purpose": "",
-    "alt": "Ruggable",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ruggable",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/deathwishcoffee.svg",
-    "subject": "Death Wish Coffee",
-    "purpose": "",
-    "alt": "Death Wish Coffee",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "deathwishcoffee",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/stumptowncoffee.svg",
-    "subject": "Stumptown Coffee",
-    "purpose": "",
-    "alt": "Stumptown Coffee",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "stumptowncoffee",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/intelligentsia.svg",
-    "subject": "Intelligentsia",
-    "purpose": "",
-    "alt": "Intelligentsia",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "intelligentsia",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/glossier.svg",
-    "subject": "Glossier",
-    "purpose": "",
-    "alt": "Glossier",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "glossier",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kyliecosmetics.svg",
-    "subject": "Kylie Cosmetics",
-    "purpose": "",
-    "alt": "Kylie Cosmetics",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kyliecosmetics",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rarebeauty.svg",
-    "subject": "Rare Beauty",
-    "purpose": "",
-    "alt": "Rare Beauty",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rarebeauty",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/beardbrand.svg",
-    "subject": "Beardbrand",
-    "purpose": "",
-    "alt": "Beardbrand",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "beardbrand",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/opt-directory.svg",
-    "subject": "This directory",
-    "purpose": "",
-    "alt": "This directory",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "opt-directory",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/opt-manual.svg",
-    "subject": "Hand-built search list",
-    "purpose": "",
-    "alt": "Hand-built search list",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "opt-manual",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/opt-database.svg",
-    "subject": "Bulk commercial database",
-    "purpose": "",
-    "alt": "Bulk commercial database",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "opt-database",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/boll-and-branch.svg",
-    "subject": "Boll & Branch",
-    "purpose": "",
-    "alt": "Boll & Branch",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "boll-and-branch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/death-wish-coffee.svg",
-    "subject": "Death Wish Coffee",
-    "purpose": "",
-    "alt": "Death Wish Coffee",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "death-wish-coffee",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/stumptown-coffee.svg",
-    "subject": "Stumptown Coffee Roasters",
-    "purpose": "",
-    "alt": "Stumptown Coffee Roasters",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "stumptown-coffee",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/intelligentsia-coffee.svg",
-    "subject": "Intelligentsia Coffee",
-    "purpose": "",
-    "alt": "Intelligentsia Coffee",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "intelligentsia-coffee",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kylie-cosmetics.svg",
-    "subject": "Kylie Cosmetics",
-    "purpose": "",
-    "alt": "Kylie Cosmetics",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kylie-cosmetics",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rare-beauty.svg",
-    "subject": "Rare Beauty",
-    "purpose": "",
-    "alt": "Rare Beauty",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rare-beauty",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/slots/home-hero.png",
+      "subject": "Hands typing on a laptop at a wooden desk in daylight, an open notebook and a pen beside it",
+      "purpose": "",
+      "alt": "Hands typing on a laptop while researching online storefronts",
+      "source": "https://images.pexels.com/photos/7054536/pexels-photo-7054536.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/hands-on-a-laptop-7054536/",
+      "license": "pexels-license",
+      "attribution": "Kindel Media via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "coverage",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": "",
+      "caption": "A shortlist you can check store by store, not a list you have to trust."
+    },
+    {
+      "path": "/images/slots/check-on-phone.png",
+      "subject": "A hand holding a smartphone near a window in daylight, thumb on the screen turned away from the camera",
+      "purpose": "",
+      "alt": "A hand holding a smartphone in daylight while a store's public page is opened for a check",
+      "source": "https://images.pexels.com/photos/7054501/pexels-photo-7054501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-using-a-cell-phone-in-front-of-a-laptop-7054501/",
+      "license": "pexels-license",
+      "attribution": "Kindel Media via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-we-flag",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": "",
+      "caption": "The check happens on the store's own public page, on the date printed beside it."
+    },
+    {
+      "path": "/images/slots/shortlist-pages.png",
+      "subject": "A hand with a pen resting on a printed page on a wooden table, a laptop corner and a cup at the top of the frame",
+      "purpose": "",
+      "alt": "A hand marking a printed research page beside a laptop on a wooden table",
+      "source": "https://images.pexels.com/photos/6632623/pexels-photo-6632623.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-hand-on-a-laptop-6632623/",
+      "license": "pexels-license",
+      "attribution": "kaboompics via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/shopify-store-list/",
+      "sectionId": "workflow",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": "",
+      "caption": "Notes taken beside the live storefronts, on the day they were read."
+    },
+    {
+      "path": "/images/slots/contact-band.png",
+      "subject": "A laptop open on a kitchen table in morning light with a mug and a hand resting on the keyboard",
+      "purpose": "",
+      "alt": "A laptop and a mug on a table in morning light, a hand resting on the keyboard",
+      "source": "https://images.pexels.com/photos/8473792/pexels-photo-8473792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-mug-8473792/",
+      "license": "pexels-license",
+      "attribution": "Cup of Couple via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/contact/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/slots/closing-band.png",
+      "subject": "Morning sunlight falling across an empty wooden table by a window",
+      "purpose": "",
+      "alt": "Morning light falling across an empty wooden table by a window",
+      "source": "https://images.pexels.com/photos/18405036/pexels-photo-18405036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/sunlight-over-cafe-interior-18405036/",
+      "license": "pexels-license",
+      "attribution": "Dũng Phạm via Pexels",
+      "kind": "decorative",
+      "role": "atmospheric-background",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/entities/allbirds.svg",
+      "subject": "Allbirds",
+      "purpose": "",
+      "alt": "Allbirds",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "allbirds",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/gymshark.svg",
+      "subject": "Gymshark",
+      "purpose": "",
+      "alt": "Gymshark",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "gymshark",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tentree.svg",
+      "subject": "Tentree",
+      "purpose": "",
+      "alt": "Tentree",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tentree",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/brooklinen.svg",
+      "subject": "Brooklinen",
+      "purpose": "",
+      "alt": "Brooklinen",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "brooklinen",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/bollandbranch.svg",
+      "subject": "Boll & Branch",
+      "purpose": "",
+      "alt": "Boll & Branch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "bollandbranch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/blueland.svg",
+      "subject": "Blueland",
+      "purpose": "",
+      "alt": "Blueland",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "blueland",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ruggable.svg",
+      "subject": "Ruggable",
+      "purpose": "",
+      "alt": "Ruggable",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ruggable",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/deathwishcoffee.svg",
+      "subject": "Death Wish Coffee",
+      "purpose": "",
+      "alt": "Death Wish Coffee",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "deathwishcoffee",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/stumptowncoffee.svg",
+      "subject": "Stumptown Coffee",
+      "purpose": "",
+      "alt": "Stumptown Coffee",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "stumptowncoffee",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/intelligentsia.svg",
+      "subject": "Intelligentsia",
+      "purpose": "",
+      "alt": "Intelligentsia",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "intelligentsia",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/glossier.svg",
+      "subject": "Glossier",
+      "purpose": "",
+      "alt": "Glossier",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "glossier",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kyliecosmetics.svg",
+      "subject": "Kylie Cosmetics",
+      "purpose": "",
+      "alt": "Kylie Cosmetics",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kyliecosmetics",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rarebeauty.svg",
+      "subject": "Rare Beauty",
+      "purpose": "",
+      "alt": "Rare Beauty",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rarebeauty",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/beardbrand.svg",
+      "subject": "Beardbrand",
+      "purpose": "",
+      "alt": "Beardbrand",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "beardbrand",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/opt-directory.svg",
+      "subject": "This directory",
+      "purpose": "",
+      "alt": "This directory",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "opt-directory",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/opt-manual.svg",
+      "subject": "Hand-built search list",
+      "purpose": "",
+      "alt": "Hand-built search list",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "opt-manual",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/opt-database.svg",
+      "subject": "Bulk commercial database",
+      "purpose": "",
+      "alt": "Bulk commercial database",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "opt-database",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/boll-and-branch.svg",
+      "subject": "Boll & Branch",
+      "purpose": "",
+      "alt": "Boll & Branch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "boll-and-branch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/death-wish-coffee.svg",
+      "subject": "Death Wish Coffee",
+      "purpose": "",
+      "alt": "Death Wish Coffee",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "death-wish-coffee",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/stumptown-coffee.svg",
+      "subject": "Stumptown Coffee Roasters",
+      "purpose": "",
+      "alt": "Stumptown Coffee Roasters",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "stumptown-coffee",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/intelligentsia-coffee.svg",
+      "subject": "Intelligentsia Coffee",
+      "purpose": "",
+      "alt": "Intelligentsia Coffee",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "intelligentsia-coffee",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kylie-cosmetics.svg",
+      "subject": "Kylie Cosmetics",
+      "purpose": "",
+      "alt": "Kylie Cosmetics",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kylie-cosmetics",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rare-beauty.svg",
+      "subject": "Rare Beauty",
+      "purpose": "",
+      "alt": "Rare Beauty",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rare-beauty",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{\n  --background:#EFEDE0;\n  --surface:#FDFCF7;\n  --surface-alt:#E2DFCE;\n  --text:#14201B;\n  --accent:#0F4A31;\n  --on-accent:#FDFCF7;\n  --line:#B9B49C;\n  --cat-apparel:#2F5E6B;\n  --cat-home:#5E6A33;\n  --cat-coffee:#6A4630;\n  --cat-beauty:#9A3B52;\n  --radius:10px;\n  --radius-lg:16px;\n  --radius-ctl:9px;\n}\nhtml,body{background:var(--background);color:var(--text);}\nbody{font-family:'Spline Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;font-variant-numeric:tabular-nums;}\nh1,h2,h3,h4,.ss-display{font-family:'Young Serif',Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-0.01em;line-height:1.15;text-wrap:balance;}\np{text-wrap:pretty;}\n.ss-hero{background:var(--accent);color:var(--on-accent);}\n.ss-hero h1{color:var(--on-accent);}\n.ss-hero a{color:var(--on-accent);}\n.ss-section .ss-band, .ss-band{background:var(--surface-alt);}\n.ss-tool{background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius-lg);color:var(--text);}\n.ss-tool input,.ss-tool select,.ss-tool textarea{background:var(--surface);color:var(--text);border:2px solid #6E7A6A;border-radius:var(--radius-ctl);min-height:48px;font-family:'Spline Sans',system-ui,sans-serif;}\n.ss-tool input:hover,.ss-tool select:hover,.ss-tool textarea:hover{border-color:var(--accent);}\n.ss-tool input:focus-visible,.ss-tool select:focus-visible,.ss-tool textarea:focus-visible,.ss-tool a:focus-visible,summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n.ss-hero a:focus-visible,.ss-hero button:focus-visible{outline:3px solid var(--on-accent);outline-offset:2px;}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:var(--radius-ctl);min-height:52px;font-weight:600;}\n.ss-primary:hover{background:#0B3A26;border-color:#0B3A26;}\n.ss-primary:active{background:#082E1E;border-color:#082E1E;}\n.ss-primary[aria-disabled=\"true\"],.ss-primary:disabled{background:#C7D0C8;border-color:#C7D0C8;color:#20302A;}\n.ss-secondary{background:var(--surface);color:var(--text);border:2px solid var(--accent);border-radius:var(--radius-ctl);min-height:46px;font-weight:600;}\n.ss-secondary:hover{background:var(--surface-alt);}\n.ss-secondary:active{background:#D5D1BE;}\n[data-cat]{border-left:10px solid var(--line);}\n[data-cat=\"apparel\"]{border-left-color:var(--cat-apparel);}\n[data-cat=\"home\"]{border-left-color:var(--cat-home);}\n[data-cat=\"coffee\"]{border-left-color:var(--cat-coffee);}\n[data-cat=\"beauty\"]{border-left-color:var(--cat-beauty);}\n.ss-chip[data-cat]{border-left-width:10px;}\n.ss-chip[aria-pressed=\"true\"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent);}\n.ss-chip:hover{background:var(--surface-alt);}\n.ss-table th{border-bottom:2px solid var(--text);}\n.ss-table tr:nth-child(even){background:var(--surface-alt);}\n.ss-status{color:#3B4A41;}\n.ss-status[data-state=\"error\"]{color:#8F1D2C;}\n.ss-status[data-state=\"success\"]{color:var(--accent);font-weight:600;}\n.ss-faq summary{font-family:'Young Serif',Georgia,serif;font-size:20px;}\n.ss-faq summary:hover{color:var(--accent);}\n.ss-closing{background:var(--accent);color:var(--on-accent);}\n.ss-closing a{color:var(--on-accent);}\n@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important;}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "store-directory-search"
+    "executableCapabilityIds": [
+      "store-directory-search"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Young+Serif:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Young+Serif:wght@400;700&display=swap"],
   "ogImage": "/images/slots/home-hero.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Directory",
-    "links": [
-      {
-        "label": "Store Finder",
-        "href": "/"
-      },
-      {
-        "label": "All Stores",
-        "href": "/shopify-store-list/"
-      }
-    ]
-  },
-  {
-    "title": "Trust",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Directory",
+      "links": [
+        {
+          "label": "Store Finder",
+          "href": "/"
+        },
+        {
+          "label": "All Stores",
+          "href": "/shopify-store-list/"
+        }
+      ]
+    },
+    {
+      "title": "Trust",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Ecommerce Store Finder is an independent site run by its owner, with no affiliation, sponsorship or endorsement from Shopify or from any store it names. Every storefront was checked by hand on 2026-12-28 and can change after that date.",
+  "analyticsTags": {
+    "ga4": "G-X5W51DTSLT",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "ecommercestorefinder.com"
+    }
   }
-],
-  "footerNote": "Ecommerce Store Finder is an independent site run by its owner, with no affiliation, sponsorship or endorsement from Shopify or from any store it names. Every storefront was checked by hand on 2026-12-28 and can change after that date."
 }
