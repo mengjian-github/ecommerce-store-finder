@@ -25,6 +25,11 @@
       "id": "changes",
       "title": "Changes to this policy",
       "body": "If the way this site handles data ever changes, this page will be updated to say so before the change goes live, and the date at the top of the page will move."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
