@@ -71,17 +71,23 @@ a:hover {
 
 /* ---------- Buttons: one filled primary, one outlined secondary ---------- */
 
-.btn {
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-chip,
+.dir-sample-btn,
+.dir-chip {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
   min-height: 44px;
-  padding: 0.6rem 1.3rem;
+  padding: 0.55rem 1.2rem;
   border-radius: var(--radius-small);
   font-family: inherit;
-  font-size: 1rem;
-  font-weight: 500;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
   text-decoration: none;
   cursor: pointer;
   transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
@@ -101,6 +107,11 @@ a:hover {
 
 .btn-primary:active {
   background: #082e1f;
+}
+
+button:not(:disabled),
+a[role="button"] {
+  cursor: pointer;
 }
 
 .btn-secondary {
@@ -374,6 +385,22 @@ a:hover {
 
 .copy-section {
   max-width: 80ch;
+}
+
+.sample-value {
+  margin-block-start: var(--space-xl, 3rem);
+}
+
+.sample-value-notes {
+  margin-block-start: 1.25rem;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
+  max-width: 80ch;
+}
+
+.sample-value-notes li {
+  line-height: 1.65;
 }
 
 .copy-section-title {
@@ -703,7 +730,7 @@ a:hover {
   font: inherit;
   color: var(--ink);
   background: var(--ivory);
-  border: 1.5px solid #b9b8a6;
+  border: 1.5px solid var(--green);
   border-radius: var(--radius-small);
   padding: 0.6rem 0.8rem;
   min-height: 44px;
@@ -802,7 +829,7 @@ a:hover {
   font: inherit;
   color: var(--ink);
   background: var(--ivory);
-  border: 1.5px solid #b9b8a6;
+  border: 1.5px solid var(--green);
   border-radius: var(--radius-small);
   padding: 0.6rem 0.8rem;
   min-height: 44px;
@@ -819,14 +846,16 @@ a:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
   min-height: 44px;
-  padding: 0.5rem 1.1rem;
+  padding: 0.6rem 1.3rem;
   border-radius: var(--radius-small);
-  border: 1.5px solid var(--green);
+  border: 1px solid var(--green);
   background: var(--green);
   color: var(--ivory);
   font: inherit;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  font-weight: 500;
   cursor: pointer;
 }
 
@@ -862,9 +891,10 @@ a:hover {
 }
 
 .dir-chip[aria-pressed="true"] {
-  background: var(--green);
+  background: rgba(15, 74, 49, 0.08);
   border-color: var(--green);
-  color: var(--ivory);
+  color: var(--green-deep);
+  font-weight: 600;
 }
 
 .dir-chip[aria-pressed="true"] .cat-bar {
@@ -872,9 +902,9 @@ a:hover {
 }
 
 .dir-chip[aria-pressed="true"]:hover {
-  background: var(--green-deep);
+  background: rgba(15, 74, 49, 0.16);
   border-color: var(--green-deep);
-  color: var(--ivory);
+  color: var(--green-deep);
 }
 
 .dir-toolbar {
@@ -977,18 +1007,25 @@ a:hover {
 }
 
 .dir-row-actions button {
-  min-height: 32px;
-  padding: 0.2rem 0.6rem;
+  flex: 1 1 7rem;
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 36px;
+  padding: 0.25rem 0.6rem;
   border-radius: var(--radius-small);
-  border: 1px solid #b9b8a6;
-  background: var(--ivory);
+  border: 1.5px solid var(--green);
+  background: transparent;
+  color: var(--green);
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   cursor: pointer;
 }
 
 .dir-row-actions button:hover {
-  border-color: var(--green);
+  background: rgba(15, 74, 49, 0.08);
   color: var(--green-deep);
 }
 

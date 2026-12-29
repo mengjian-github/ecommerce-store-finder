@@ -49,8 +49,25 @@ export default function StoreDirectoryTool({
   const [compare, setCompare] = useState<string[]>([]);
   const [expanded, setExpanded] = useState<string | null>(null);
   const [status, setStatus] = useState("");
+  const [runState, setRunState] = useState<"idle" | "working" | "success">("idle");
+  const runTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [hydrated, setHydrated] = useState(false);
   const savedRef = useRef(false);
+
+  useEffect(() => {
+    return () => {
+      if (runTimer.current) clearTimeout(runTimer.current);
+    };
+  }, []);
+
+  // Tool state stays idle while browsing the preloaded list; it only moves
+  // working -> success around a real visitor-triggered directory run.
+  function runToolAction(action: () => void, settleMs = 240) {
+    action();
+    setRunState("working");
+    if (runTimer.current) clearTimeout(runTimer.current);
+    runTimer.current = setTimeout(() => setRunState("success"), settleMs);
+  }
 
   useEffect(() => {
     setShortlist(readKeys(SHORTLIST_KEY));
@@ -158,9 +175,8 @@ export default function StoreDirectoryTool({
       className="dir-tool"
       data-capability="store-directory-search"
       data-operation="dataset-query"
-      data-state={filtered.length === 0 ? "empty" : "success"}
     >
-      <ToolFrame state={filtered.length === 0 ? "idle" : "success"} className="dir-frame">
+      <ToolFrame state={runState} className="dir-frame">
         <div className="dir-controls">
           <div className="dir-search-row">
             <label className="dir-search-label" htmlFor="dir-search-input">
@@ -169,7 +185,7 @@ export default function StoreDirectoryTool({
                 id="dir-search-input"
                 type="search"
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
+                onChange={(e) => runToolAction(() => setQuery(e.target.value), 320)}
                 placeholder={t.searchPlaceholder}
                 autoComplete="off"
               />
@@ -177,7 +193,7 @@ export default function StoreDirectoryTool({
             <button
               type="button"
               className="dir-sample-btn"
-              onClick={() => setQuery("coffee")}
+              onClick={() => runToolAction(() => setQuery("coffee"))}
             >
               {t.trySample}
             </button>
@@ -191,7 +207,7 @@ export default function StoreDirectoryTool({
                 data-active={category === chip ? "true" : "false"}
                 data-category={chip}
                 aria-pressed={category === chip}
-                onClick={() => setCategory(chip)}
+                onClick={() => runToolAction(() => setCategory(chip))}
               >
                 {chip !== "All" && (
                   <span className="cat-bar" data-cat={chip} aria-hidden="true" />
@@ -213,7 +229,7 @@ export default function StoreDirectoryTool({
           </div>
           <div className="dir-toolbar-actions">
             {(query || category !== "All") && (
-              <button type="button" className="btn-quiet" onClick={resetFilters}>
+              <button type="button" className="btn-quiet" onClick={() => runToolAction(resetFilters)}>
                 {t.resetFilters}
               </button>
             )}
@@ -222,7 +238,7 @@ export default function StoreDirectoryTool({
               className="btn-secondary dir-export"
               aria-disabled={filtered.length === 0}
               data-shipsite-export="csv"
-              onClick={exportCsv}
+              onClick={() => runToolAction(exportCsv)}
             >
               {filtered.length === 0 ? t.exportCsvEmpty : t.exportCsv}
             </button>
@@ -271,7 +287,7 @@ export default function StoreDirectoryTool({
           <div className="dir-empty" role="region" aria-label={t.emptyTitle} data-tool-output data-state="empty">
             <p className="dir-empty-title">{query ? formatMessage(t.emptyNamed, { query }) : t.emptyTitle}</p>
             <p className="dir-empty-body">{t.emptyBody}</p>
-            <button type="button" className="btn-secondary" onClick={resetFilters}>
+            <button type="button" className="btn-secondary" onClick={() => runToolAction(resetFilters)}>
               {t.resetFilters}
             </button>
           </div>

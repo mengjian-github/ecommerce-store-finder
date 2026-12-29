@@ -103,6 +103,14 @@
     {
       "question": "Is this site run by or affiliated with the stores it lists, or with Shopify?",
       "answer": "No. Ecommerce Store Finder is an independent site run by its owner, with no affiliation, sponsorship or endorsement from any store it names or from Shopify. Rows cite what the storefronts themselves show, and this site's [privacy policy](/privacy/) and [terms](/terms/) apply to your use of it."
+    },
+    {
+      "question": "How do cancellation and refunds work here?",
+      "answer": "There is nothing to cancel and no payment to refund. Searching the directory, saving a shortlist, comparing up to three stores and exporting CSV are all free, need no account, and never ask for payment details."
+    },
+    {
+      "question": "What if a paid plan is offered in the future?",
+      "answer": "If a paid plan is ever offered, its exact price, cancellation steps and refund terms will be written beside the plan before checkout, so you can read and verify them before paying anything. Any terms that apply to a purchase would be only the ones stated there."
     }
   ],
   "schema": {
