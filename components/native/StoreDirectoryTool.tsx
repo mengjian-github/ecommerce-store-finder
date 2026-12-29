@@ -237,6 +237,8 @@ export default function StoreDirectoryTool({
               type="button"
               className="btn-secondary dir-export"
               aria-disabled={filtered.length === 0}
+              data-jtbd-action="store-directory-search"
+              data-tool-action="primary"
               data-shipsite-export="csv"
               onClick={() => runToolAction(exportCsv)}
             >
