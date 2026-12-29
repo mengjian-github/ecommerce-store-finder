@@ -1,8 +1,20 @@
 // First-party JSON endpoints owned by this site (mounted in worker.mjs).
 // POST /api/_site/contact writes the owner's D1 inbox table shipsite_contact_messages.
-// POST /api/_site/events accepts the kit's anonymous aggregate events with 204.
+// POST /api/_site/events stores the kit's anonymous aggregate events in shipsite_events.
 
 import { fulfillStripeEvent } from "./stripe-fulfill.mjs";
+import { recordEvent } from "./events.mjs";
+
+/** Events only the Worker's own code may write (server-side, with evs_ ids). */
+export const SERVER_ONLY_EVENTS = new Set([
+  "purchase",
+  "refund",
+  "paid_task",
+  "checkout_started",
+  "checkout_completed",
+  "checkout_expired",
+  "payment_failed",
+]);
 
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), {
@@ -57,6 +69,23 @@ export async function handleSiteApi(request, env) {
 
   if (path === "/api/_site/events") {
     if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+    let body;
+    try {
+      body = await request.json();
+    } catch {
+      return json({ error: "bad_request" }, 400);
+    }
+    const list = Array.isArray(body?.events) ? body.events : [body];
+    for (const item of list) {
+      const name = typeof item?.name === "string" ? item.name.trim() : "";
+      if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) return json({ error: "bad_name" }, 400);
+      if (SERVER_ONLY_EVENTS.has(name)) return json({ error: "server_only_event" }, 400);
+    }
+    try {
+      await recordEvent(env, list);
+    } catch {
+      // A measurement write failure never breaks the visitor's page.
+    }
     return new Response(null, { status: 204 });
   }
 
