@@ -182,6 +182,17 @@
       "copyContractRef": "copy:b8922cd8f46daec9e503e8788f8443e7975b3ca3c3957fe56fef3c1dc2b08262",
       "verdict": "not_applicable",
       "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About Ecommerce Store Finder – Free Online Store Directory",
+      "description": "What Ecommerce Store Finder is: a free, anonymous directory of 14 curated online stores with likely Shopify signals, source links and check dates.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-29",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -192,6 +203,10 @@
     {
       "label": "All Stores",
       "href": "/shopify-store-list/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
     }
   ],
   "navGroups": [],
@@ -1509,6 +1524,10 @@
       "title": "Trust",
       "links": [
         {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
           "label": "Contact",
           "href": "/contact/"
         },
@@ -1532,6 +1551,8 @@
   "attribution": false,
   "analyticsTags": {
     "ga4": "G-X5W51DTSLT",
+    "clarity": "100ealgrieu",
+    "gtm": "GTM-PZT92RT7",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "ecommercestorefinder.com"

@@ -1,0 +1,63 @@
+{
+  "title": "About Ecommerce Store Finder – Free Online Store Directory",
+  "description": "What Ecommerce Store Finder is: a free, anonymous directory of 14 curated online stores with likely Shopify signals, source links and check dates.",
+  "h1": "About Ecommerce Store Finder",
+  "heroText": "Ecommerce Store Finder is a free, anonymous, searchable directory of curated public online stores. Each row is labeled likely Shopify based on signals its own public pages show, with a source link and check date attached. It is built for sellers researching comparable stores, and it is clearly not a store locator for finding physical shops.",
+  "ctas": [
+    {
+      "label": "Start searching",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Browse the Shopify store list",
+      "href": "/shopify-store-list/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "coverage",
+      "title": "A deliberately small, checkable set",
+      "body": "The directory covers 14 seed storefronts across apparel, home, coffee and beauty. Every row was opened and checked on 2026-12-28. Its platform signal is written as likely, never as a verified platform declaration, and sits beside an HTTPS source link and the check date so you can inspect the basis yourself. Keeping the set small and curated is a choice: you can review every candidate rather than trust an unexamined bulk list. Absence from the directory does not mean a store is not relevant, and a listing is not an endorsement or a claim of affiliation with Shopify."
+    },
+    {
+      "id": "research-job",
+      "title": "Built for one focused research session",
+      "body": "When you are comparing products, positioning or presentation, the job is not to read a database. It is to pick 3–5 comparable stores, verify each against its own storefront, and leave with a shortlist you can take away. The source links take you to the merchants' public pages, while the saved selection and CSV export keep the results you chose in your working notes."
+    },
+    {
+      "id": "features",
+      "title": "How the finder works",
+      "body": "The tools stay on the directory page and do not require an account. Shortlist data is kept in your browser so it is available on your device rather than tied to a registered profile.",
+      "items": [
+        {
+          "title": "Search and category filters",
+          "body": "Search is case insensitive and updates a live result count. The Apparel, Home, Coffee and Beauty filter chips combine with your search term, so a row must satisfy both. Reset clears the active query and category filters to restore the full set."
+        },
+        {
+          "title": "A shortlist that stays local",
+          "body": "Save stores to a local shortlist that survives a page reload in the same browser. Trim individual entries or clear the list as your research set changes."
+        },
+        {
+          "title": "Compare three stores",
+          "body": "Choose up to 3 stores to compare side by side. The comparison is limited to that group so differences between candidates remain easy to inspect together."
+        },
+        {
+          "title": "Export the current selection",
+          "body": "Download a CSV of your current selection, with the exported rows matching what you have selected rather than an earlier search state."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Use the directory, or go deeper elsewhere",
+      "body": "Start with the main finder on the [home page](/) when you want a quick query. If you want the full directory context and category coverage in one place, browse the same stores as the [Shopify store list](/shopify-store-list/). For a deeper review of one individual store, you can optionally visit [store-analyzer.com](https://store-analyzer.com/). That is a separate external site, with no ownership or affiliation with Ecommerce Store Finder.",
+      "items": [
+        {
+          "title": "Questions, corrections and broken links",
+          "body": "If a listing looks wrong, a platform signal needs review, or a store link no longer works, send the details through the [contact page](/contact/). Reporting a specific row helps keep a small directory checkable."
+        }
+      ]
+    }
+  ]
+}
