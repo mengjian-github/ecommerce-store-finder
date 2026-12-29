@@ -1528,6 +1528,8 @@
     }
   ],
   "footerNote": "Ecommerce Store Finder is an independent site run by its owner, with no affiliation, sponsorship or endorsement from Shopify or from any store it names. Every storefront was checked by hand on 2026-12-28 and can change after that date.",
+  "contactEmail": "hello@ecommercestorefinder.com",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-X5W51DTSLT",
     "plausible": {
