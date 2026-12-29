@@ -181,7 +181,7 @@ export default function StoreDirectoryTool({
       data-operation="dataset-query"
       data-state={runState === "working" ? "working" : filtered.length === 0 ? "empty" : "success"}
     >
-      <ToolFrame state={runState === "working" ? "working" : filtered.length === 0 ? "idle" : "success"} className="dir-frame">
+      <ToolFrame state={runState === "working" ? "working" : runState === "success" ? "success" : "idle"} className="dir-frame">
         <div className="dir-controls">
           <div className="dir-search-row">
             <label className="dir-search-label" htmlFor="dir-search-input">
