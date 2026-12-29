@@ -49,6 +49,8 @@ export default function StoreDirectoryTool({
   const [compare, setCompare] = useState<string[]>([]);
   const [expanded, setExpanded] = useState<string | null>(null);
   const [status, setStatus] = useState("");
+  const [runState, setRunState] = useState<"idle" | "working" | "success">("idle");
+  const runTimerRef = useRef<number | null>(null);
   const [hydrated, setHydrated] = useState(false);
   const savedRef = useRef(false);
 
@@ -113,7 +115,26 @@ export default function StoreDirectoryTool({
     setQuery("");
     setCategory("All");
     setStatus("");
+    setRunState("idle");
   }
+
+  function runToolAction() {
+    if (runTimerRef.current !== null) window.clearTimeout(runTimerRef.current);
+    setQuery("coffee");
+    setCategory("All");
+    setStatus("");
+    setRunState("working");
+    runTimerRef.current = window.setTimeout(() => {
+      runTimerRef.current = null;
+      setRunState("success");
+    }, 200);
+  }
+
+  useEffect(() => {
+    return () => {
+      if (runTimerRef.current !== null) window.clearTimeout(runTimerRef.current);
+    };
+  }, []);
 
   function exportCsv() {
     if (filtered.length === 0) {
@@ -158,9 +179,9 @@ export default function StoreDirectoryTool({
       className="dir-tool"
       data-capability="store-directory-search"
       data-operation="dataset-query"
-      data-state={filtered.length === 0 ? "empty" : "success"}
+      data-state={runState === "working" ? "working" : filtered.length === 0 ? "empty" : "success"}
     >
-      <ToolFrame state={filtered.length === 0 ? "idle" : "success"} className="dir-frame">
+      <ToolFrame state={runState === "working" ? "working" : runState === "success" ? "success" : "idle"} className="dir-frame">
         <div className="dir-controls">
           <div className="dir-search-row">
             <label className="dir-search-label" htmlFor="dir-search-input">
@@ -177,7 +198,8 @@ export default function StoreDirectoryTool({
             <button
               type="button"
               className="dir-sample-btn"
-              onClick={() => setQuery("coffee")}
+              data-jtbd-action="true"
+              onClick={runToolAction}
             >
               {t.trySample}
             </button>
@@ -230,7 +252,7 @@ export default function StoreDirectoryTool({
         </div>
 
         {filtered.length > 0 ? (
-          <div className="dir-result ss-scroll" data-tool-output data-state="ready">
+          <div className="dir-result ss-scroll" data-tool-output data-state={runState === "working" ? "working" : "ready"}>
             <table className="dir-table">
               <thead>
                 <tr>
