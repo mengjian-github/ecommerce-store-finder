@@ -193,6 +193,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-29",
       "canonical": "/about/"
+    },
+    {
+      "path": "/ecommerce-store-examples/",
+      "contentKey": "ecommerce-store-examples",
+      "role": "guide",
+      "title": "Ecommerce Store Examples: 14 Real Stores Compared",
+      "description": "See 14 real ecommerce store examples in apparel, home, coffee and beauty: product focus, platform signals, a three-store comparison, checks dated 2026-12-28.",
+      "index": true,
+      "navLabel": "Store examples",
+      "lastModified": "2026-12-28",
+      "canonical": "/ecommerce-store-examples/"
     }
   ],
   "nav": [
@@ -203,6 +214,10 @@
     {
       "label": "All Stores",
       "href": "/shopify-store-list/"
+    },
+    {
+      "label": "Store examples",
+      "href": "/ecommerce-store-examples/"
     },
     {
       "label": "About",
@@ -1517,6 +1532,10 @@
         {
           "label": "All Stores",
           "href": "/shopify-store-list/"
+        },
+        {
+          "label": "Store examples",
+          "href": "/ecommerce-store-examples/"
         }
       ]
     },

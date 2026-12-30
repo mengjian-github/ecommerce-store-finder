@@ -29,7 +29,9 @@ export default function ShopifyStoreListPage({ content }: { content: PageContent
           <Sections sections={content.sections as CopySection[]} t={t} toolHref="/shopify-store-list/#finder" />
           <p className="doc-lead">
             Want to know who runs this directory and how each row is checked? Read{" "}
-            <a href="/about/">about Ecommerce Store Finder</a>.
+            <a href="/about/">about Ecommerce Store Finder</a>. Looking for named examples grouped by category
+            positioning? See{" "}
+            <a href="/ecommerce-store-examples/">14 real ecommerce store examples</a>.
           </p>
           {content.faq?.length ? (
             <section className="copy-faq" aria-labelledby="faq-title">

@@ -7,6 +7,7 @@ import type { PageContent } from "../../lib/content";
 
 import HomePage from "./HomePage";
 import ContactPage from "./ContactPage";
+import EcommerceStoreExamplesPage from "./EcommerceStoreExamplesPage";
 import CookiesPage from "./CookiesPage";
 import PrivacyPage from "./PrivacyPage";
 import ShopifyStoreListPage from "./ShopifyStoreListPage";
@@ -27,6 +28,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/ecommerce-store-examples/": EcommerceStoreExamplesPage,
   "/privacy/": PrivacyPage,
   "/shopify-store-list/": ShopifyStoreListPage,
   "/terms/": TermsPage,
