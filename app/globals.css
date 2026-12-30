@@ -34,6 +34,7 @@ html {
 }
 
 body {
+  margin: 0;
   font-family: "Spline Sans", system-ui, -apple-system, sans-serif;
   font-size: var(--step-0, 1rem);
   line-height: 1.6;
@@ -67,6 +68,24 @@ a:hover {
 :focus-visible {
   outline: 2px solid var(--green);
   outline-offset: 2px;
+}
+
+/* Keep the shortcut in the tab order without adding a line above the header. */
+.chrome > .ss-skip {
+  position: fixed;
+  inset-block-start: -100vh;
+  inset-inline-start: 8px;
+}
+.chrome > .ss-skip:focus {
+  inset-block-start: 8px;
+  z-index: 1000;
+  box-sizing: border-box;
+  max-inline-size: calc(100% - 16px);
+  min-block-size: 44px;
+  padding: 10px 16px;
+  color: var(--green);
+  background: var(--paper);
+  outline: 2px solid currentColor;
 }
 
 /* ---------- Buttons: one filled primary, one outlined secondary ---------- */
@@ -633,6 +652,11 @@ a:hover {
   padding-block-end: var(--space-xl, 3rem);
 }
 
+/* Let the inner container set a single gutter for the title, tool and copy. */
+.chrome > main > :is(.home-hero, .home-body, .contact-hero) {
+  grid-column: full;
+}
+
 .chrome-green .home-hero {
   background: var(--green);
   color: var(--ivory);
@@ -640,6 +664,8 @@ a:hover {
 }
 
 .chrome-green .home-title {
+  font-size: var(--step-3);
+  text-wrap: balance;
   color: var(--ivory);
 }
 
