@@ -2,7 +2,7 @@
   "title": "Shopify Store List – Ecommerce Store Finder",
   "description": "Browse a free Shopify store list of 14 checked .com storefronts. Filter by category, compare three, save a local shortlist and export your CSV selection.",
   "h1": "All Stores: search the Shopify store list",
-  "heroText": "Search this Shopify store list of 14 curated .com storefronts spanning apparel, home, coffee and beauty. Ecommerce Store Finder is free to use anonymously and keeps the directory records close at hand, so you can inspect real merchant sites without creating an account.",
+  "heroText": "Explore a Shopify store list of 14 checked storefronts across apparel, home, coffee and beauty. Search for a product, compare up to three stores and download the matching records or the group you chose for comparison.",
   "ctas": [
     {
       "label": "Search all stores above",
@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Search, save and compare stores",
-      "body": "Use brand names, domain fragments, categories or product tags to narrow the directory. Matching is case insensitive, and active category filters combine with the search phrase to show only rows that satisfy both. If you followed a saved link from elsewhere, [jump back to the working store search](/shopify-store-list/#tool) before starting a fresh pass.",
+      "body": "To use the Shopify store list, start with one detail you remember. A brand name, part of a domain or a word such as bedding can be enough. The search reads the directory fields and combines the text with your category choice. If you have been reading the examples, [return to the search box](/shopify-store-list/#finder) to try the same inputs.\n\nCheck the comparison count before you export. For example, compare Stumptown Coffee Roasters and Intelligentsia Coffee. Switch to All categories and type bedding. The visible rows change to Brooklinen and Boll & Branch. The comparison still holds the coffee shops, so the first CSV contains coffee shops. Remove both comparisons and export once more to get the two bedding rows. Saving a shop to your shortlist does not add it to either file.",
       "items": [
         {
           "title": "Readable result rows",
@@ -27,7 +27,7 @@
         },
         {
           "title": "A local store shortlist",
-          "body": "Saved rows stay available when you reload the page in the same browser. Remove individual entries whenever your research set changes, or use the clear action to empty the list."
+          "body": "Saved stores stay in this browser after a reload. To empty the shortlist, choose Remove for each saved store. To keep a copy of a small shortlist, add those stores to an empty comparison and check the names in the exported file."
         },
         {
           "title": "Side-by-side shortlist review",
@@ -35,7 +35,7 @@
         },
         {
           "title": "CSV export of your selection",
-          "body": "Export the current selection rather than a stale cached view. Columns are Store, Domain, Category, Product focus, Platform label, Source URL and Checked date."
+          "body": "A nonempty comparison takes priority over search results. With no stores in the comparison, the file follows your filters. The seven headers are Store, Domain, Category, Product focus, Platform signal, Source and Checked."
         }
       ],
       "steps": [
@@ -48,7 +48,7 @@
     {
       "id": "worked-query",
       "title": "Worked domain and tag examples",
-      "body": "These examples use the fields already in the table, so you can verify each output against a named row. They illustrate useful queries rather than promising that every partial word identifies a unique merchant.",
+      "body": "A name and a product word answer different questions in the Shopify store list. Use a domain fragment to identify one merchant. Use a product word to find stores that might be worth visiting together. Search with All categories selected first so that a category left over from your last visit cannot hide the row you want.",
       "steps": [
         {
           "title": "Find a domain whose spelling differs from its brand",
@@ -63,7 +63,7 @@
     {
       "id": "coverage",
       "title": "Coverage by category",
-      "body": "The seed set contains three apparel stores, four home stores, three coffee stores and four beauty stores. Every entry is a public storefront on a .com domain whose page was checked on 2026-12-28.",
+      "body": "This Shopify store list includes fourteen storefronts with domains ending in .com. The directory records show a check date of December 28, 2026. The four groups contain three Apparel entries, four Home entries, three Coffee entries and four Beauty entries. Read the groups below as starting points for research. A store outside these fourteen could still be a good example for your project.",
       "items": [
         {
           "title": "Apparel and personal goods",
@@ -296,7 +296,7 @@
     {
       "id": "signals",
       "title": "What the platform label means",
-      "body": "Every row is labelled likely Shopify because the public storefront check observed Shopify signals. That wording describes evidence seen on the page, not a certification of the merchant's backend or a guarantee about its future setup.",
+      "body": "Each entry in the Shopify store list carries the label Likely Shopify. The check concerns signals on a public storefront on the date shown. A store can change its theme, switch platforms or direct visitors to another regional site. Keep the source address beside your own visit date if the distinction matters to your work.",
       "items": [
         {
           "title": "Source and observation date stay attached",
@@ -315,7 +315,7 @@
     {
       "id": "comparisons",
       "title": "Compare positioning within categories",
-      "body": "Directory fields are most useful when they frame a question you can answer by visiting the merchants. Compare how shops describe assortments, organize product families and make their main offer legible to a first-time visitor.",
+      "body": "Pick two stores in the Shopify store list that sell something a shopper might compare directly. Choose a single action to try on both sites, such as finding a refill or checking the contents of a bundle. Record the page where you first find the answer. That gives you a concrete basis for discussing the difference between the two experiences.",
       "items": [
         {
           "title": "Apparel: identity versus activity",
@@ -363,7 +363,7 @@
     {
       "id": "workflow",
       "title": "A repeatable store research session",
-      "body": "A practical session moves from a wide scan to a verified group of pages you can inspect directly. These worked checks also show how the search behaves when input changes.",
+      "body": "For a repeatable review, keep the original Shopify store list export and put your notes in a separate working copy. Leave the Source and Checked columns unchanged. Add the product page you visited, the date of your visit and a short observation that someone else could verify. If you return to the search after a break, look for an existing comparison before you create the next file.",
       "steps": [
         {
           "title": "Test case handling with coffee",

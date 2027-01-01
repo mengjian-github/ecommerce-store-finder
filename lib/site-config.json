@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:9f8066f720fffb42eab97332dcb92d0f3a015fa91e157b6917cf97b60ef9620f",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/shopify-store-list/",
@@ -70,7 +70,7 @@
       ],
       "copyContractRef": "copy:65c0ca1d9f7b42fbaffd90e7b8d9982a6617cce1205b1bdffbf1c37a9e875257",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/contact/",

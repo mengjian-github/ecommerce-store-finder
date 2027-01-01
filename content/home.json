@@ -34,20 +34,20 @@
           "body": "Save the rows you care about to a local shortlist, reload the page later, and remove entries one at a time. The list lives in your browser's own storage and never leaves your device."
         },
         {
-          "title": "Export the current selection",
-          "body": "Download exactly what you have filtered and saved as a CSV file, with a column for each fact the row carries. The export follows your current selection, not a fixed batch."
+          "title": "Check which stores the CSV contains",
+          "body": "When the comparison contains stores, only those stores go into the CSV. Clear the comparison to export the current filtered rows instead. Saving a store to your shortlist does not add it to that export."
         }
       ]
     },
     {
       "id": "coverage",
       "title": "What this directory covers",
-      "body": "This first version carries 14 stores across four categories: apparel, home goods, coffee and beauty. Every row was opened and checked on 2026-12-28, and each links to the storefront itself so you can confirm what it says. It is deliberately small: a list you can verify beats a database you cannot. The [full store list](/shopify-store-list/) carries each row with its platform signal, source and verification date."
+      "body": "Start with a question you can answer by looking at a store. Suppose you sell coffee and want to see how other shops help a visitor choose a first bag. The Ecommerce Store Finder gives you three places to start. Open one store that describes its range in terms of blends and one listed under specialty coffee. Look for the first choice each shop asks you to make. Is it a roast, a brewing method, a bag size or a subscription? Record the words on the page and the address where you found them.\n\nThe directory has fourteen entries. Three are in Apparel, four in Home, three in Coffee and four in Beauty. The Checked date on these records is December 28, 2026. Use the [full store list](/shopify-store-list/) for the complete set of names, domains and source links. You can use these examples to compare how stores explain a product. Fourteen selected storefronts cannot tell you how common a particular selling tactic is across a market.\n\nA useful first pass keeps one category fixed. Choose Coffee in Ecommerce Store Finder and type blends. You should see Death Wish Coffee and Stumptown Coffee Roasters. Leave Coffee selected and replace blends with specialty. This time the result is Intelligentsia Coffee. The three results come from the words in the directory records. A shop that drops out of your search could still sell a product under that description on its own website.\n\nTry one more change before you leave the filter on. Replace specialty with bedding. The empty result is a clue about your selection. The directory has bedding stores, but none of them belongs to Coffee. Choose Reset filters to recover the full fourteen rows. Search for bedding again with All categories selected. Brooklinen and Boll & Branch should now appear. If you saw no results for a longer phrase, try one distinctive word from the product or part of the merchant’s domain.\n\nThe store name opens more detail about a result. For example, open Death Wish Coffee and check the source address against www.deathwishcoffee.com. Follow the link when you want to inspect the shop itself. Write down the date you visited separately from the date in the directory. Your notes might be newer than the entry, and keeping both dates makes a change easier to explain."
     },
     {
       "id": "how-we-flag",
       "title": "How a store gets its platform signal",
-      "body": "Each row says its platform as likely: the storefront showed recognizable signals of one platform when it was checked, not that the brand confirmed it. Each check opens the store's own domain on the verification date, reads the public traces every visitor's browser sees, and records what was seen and when.",
+      "body": "A result in Ecommerce Store Finder includes a platform signal. Read “Likely Shopify” as a dated observation about the public storefront. A visitor might see a redesigned page today, or land on a regional storefront with different navigation. Neither experience on its own establishes what software the merchant uses throughout its business.\n\nKeep each observation tied to the page where you made it. If you followed a store link and ended up on a country-specific address, save that address in your notes along with the source from the row. Check that the shop name and product range agree before using it as an example. If you reach a holding page or a different company, set the row aside. You can [report a correction](/contact/) with the listed domain, the destination and the date you noticed the change.\n\nThe steps below explain where the directory’s platform label comes from. They also explain why it is worth checking the current public page before you make a decision that depends on the technology.",
       "steps": [
         {
           "title": "Open the storefront",
@@ -65,18 +65,44 @@
     },
     {
       "id": "worked-example",
-      "title": "A search in three moves",
-      "body": "Matching ignores capitals, so COFFEE and coffee return the identical three rows. One reset clears the search and the category chips together, and an unknown query returns zero rows with a clear empty state that offers the reset. Try these checks in the panel above, or follow the [full store list](/shopify-store-list/) walk-through."
+      "title": "A worked example: from a research question to a shortlist",
+      "body": "Here is one complete pass through the ecommerce store finder, using the same coffee rows the tool returns on this page, so you can replay each move in the panel above and check the result yourself. The question: which coffee stores does the directory list, how do they position differently, and where can I confirm each row?",
+      "steps": [
+        {
+          "title": "Search with the word you would use",
+          "body": "Type coffee into the search box. The count above the results drops to 3 stores — Death Wish Coffee, Stumptown Coffee Roasters and Intelligentsia Coffee — because matching reads the brand, the domain, the category and the product focus, and ignores capitals. Each row shows its category, product focus, platform signal and the 2026-12-28 check date."
+        },
+        {
+          "title": "Narrow further only if the list is still wide",
+          "body": "Three rows already answer the question, so the category chips stay on All categories. On a wider list you would tap Apparel, Home, Coffee or Beauty and then type a term on top: both filters apply at once, and one Reset filters button clears the search and the chips together."
+        },
+        {
+          "title": "Verify at the source before you trust the row",
+          "body": "Open the source link on a row and read the merchant's own page. The ecommerce store finder records what the storefront showed on the day it was checked, so a platform signal is marked likely rather than confirmed — the source link and the check date are what let you judge how fresh the row still is."
+        },
+        {
+          "title": "Compare the rows you care about",
+          "body": "Press Compare on each coffee row and the comparison panel places them side by side: category, product focus, platform signal, source and check date. Three is the cap, and removing one store frees that slot again."
+        },
+        {
+          "title": "Save the rows and export the CSV",
+          "body": "Save puts a row in your shortlist, which lives in this browser only and survives a reload. Export CSV writes the stores in your comparison when the comparison holds any, and the filtered rows when it does not, with a column for each fact the row carries — so what you compared is what you download."
+        },
+        {
+          "title": "Hand the shortlist to the full list page",
+          "body": "The [full store list](/shopify-store-list/) carries every row with its platform signal, source and verification date, and is the page to come back to after the export; the [store examples page](/ecommerce-store-examples/) groups the same stores by category positioning. Keep the CSV as your working file and the list page as your reference."
+        }
+      ]
     },
     {
       "id": "shortlist",
       "title": "Take the research with you",
-      "body": "Saved rows sit in your browser only and survive a reload; removing one entry never disturbs the others. Exporting follows whatever search term and category chip are active, so what you compared is what you download — a plain CSV with six columns per row: name, domain, category, platform signal, source and verified date."
+      "body": "Save a store when you want to find it again. Choose Compare when you want to put it beside another store. Ecommerce Store Finder treats these as separate choices. A saved shop can stay on your shortlist while you compare three others. To exchange one of the three, use Remove in the comparison panel and then choose Compare on the next row. Removing a shop from the comparison leaves the saved list available.\n\nBefore downloading anything, read the two numbers next to the results. The first counts saved shops. The comparison count tells you whether the file will follow the comparison panel or the filters. If it reads Compare 0 of 3, Export CSV uses the matching rows. With one, two or three shops in the panel, the download contains those shops even if a different category is now visible in the table.\n\nYou can check the difference with a short exercise. Save Death Wish Coffee, then compare Stumptown Coffee Roasters and Intelligentsia Coffee. Make sure All categories is selected and search for bedding. The table now shows two bedding shops. Export the file and read the Store column. The two coffee shops you chose for comparison are there. The saved shop is absent because saving alone does not choose a row for export.\n\nRemove both coffee shops from the comparison and leave bedding in the search field. Export again. The second file contains Brooklinen and Boll & Branch. You can keep Death Wish Coffee saved throughout. If the next task is to share the whole directory, check that the comparison is empty, reset the filters and look for the count of fourteen before you download.\n\nEcommerce Store Finder writes seven columns to the CSV. Store and Domain identify the merchant. Category and Product focus explain why it appeared in the search. Platform signal records the qualified label. Source contains the public link and Checked holds the directory date. Keep the original file as a reference. In a working copy, add a column for the page you actually visited, another for your visit date and one for the decision the page helped you make.\n\nA reload in the same browser kept both the saved shop and the comparison in our test. If you come back to the directory later, check the comparison count before assuming that a new search will produce a fresh file. Save a copy of the CSV somewhere you control if you need the research on another device."
     },
     {
       "id": "how-it-compares",
-      "title": "How this fits the tools you may already know",
-      "body": "Search-engine queries by hand leave verification to you, while bulk databases sell scale and daily refresh from hundreds of dollars. This directory occupies the practical middle: fourteen dated rows, each openable at its source, with no checkout between you and the shortlist. For a walk-through of how to search, filter, compare and export the list, see the [full store list](/shopify-store-list/)."
+      "title": "How this ecommerce store finder fits the tools you may already know",
+      "body": "Use Ecommerce Store Finder to choose a small group for a closer look. Use the merchant’s own pages to answer questions about what a shopper sees today. To compare the two bedding stores, for instance, start at each home page and try to find a sheet set for the same bed size. Note how many decisions you need to make before you can tell what is included. Record whether the page names the pieces in the set, shows a size guide or explains how to buy a replacement piece.\n\nKeep the comparison fair by starting both visits on the same kind of page. Opening one shop’s home page and another shop’s product page can make the second seem easier to navigate simply because you skipped the first steps. If a pop-up or region choice changes the path, include that detail. Someone reading your notes should be able to repeat the visit without guessing how you got there.\n\nA good result from this exercise might be a single design question for your own shop. Could a customer see which pieces come with a set before picking a color? Link to the page that raised the question. A visible design choice is evidence that a shop uses it. To learn whether the choice helps your customers, you would need to test it with your own audience.\n\nIf your search turns up one useful example and you want a different angle, browse the [store examples by category](/ecommerce-store-examples/). To change the comparison group or verify a domain, return to the [searchable directory](/shopify-store-list/#finder)."
     }
   ],
   "faq": [
