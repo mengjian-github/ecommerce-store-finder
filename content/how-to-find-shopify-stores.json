@@ -1,0 +1,154 @@
+{
+  "title": "How to Find Shopify Stores: Signals, Shortlists and Verification",
+  "description": "How to find Shopify stores using public storefront signals you can check yourself: likely Shopify CDN assets, theme markup and checkout paths, three ways to build a shortlist, and how to verify with a source link and check date.",
+  "h1": "How to Find Shopify Stores You Can Check Yourself",
+  "heroText": "A practical guide to finding Shopify stores from their public storefront signals, shortlisting candidates by category and product focus, and verifying each signal with a source link and a check date.",
+  "ctas": [
+    {
+      "label": "Search the live directory",
+      "href": "/shopify-store-list/#finder",
+      "primary": true
+    },
+    {
+      "label": "See store examples by category",
+      "href": "/ecommerce-store-examples/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "signals",
+      "title": "Public signals you can check on any storefront",
+      "body": "No platform listing is required to read a storefront: open the page's source and watch its network requests. Every signal below points to a Shopify-hosted storefront as **likely**, never as confirmed. A theme, an app or a custom checkout can add, copy or hide the same markup, so weigh several signals together and record what you saw.\n\nOpen the store's home page, view the page source (or the browser's network panel), and search for the patterns in the table. The same clues appear on product and cart pages, which makes them easier to compare across a shortlist.",
+      "table": {
+        "caption": "Signals a visitor can check on any public storefront, labelled likely rather than confirmed",
+        "columns": ["Signal", "Where to look", "What it suggests", "Limits"],
+        "rows": [
+          {
+            "cells": [
+              "Shopify CDN asset paths",
+              "View page source or network requests: image and script URLs on cdn.shopify.com or /cdn/shop/",
+              "Likely a Shopify-hosted storefront",
+              "Custom domains, copied themes and third-party embeds can reference other hosts"
+            ]
+          },
+          {
+            "cells": [
+              "Theme platform markup",
+              "View page source: inline scripts and data carrying Shopify.theme, Shopify.routes or Shopify.currency",
+              "Likely Shopify theme markup",
+              "Markup can change with the theme and may be trimmed by optimisation or a custom front end"
+            ]
+          },
+          {
+            "cells": [
+              "Typical Shopify-hosted script paths",
+              "Network requests loaded on first paint: assets under the store's own domain and cdn.shopify.com",
+              "Likely a Shopify storefront with app scripts",
+              "Other platforms also use third-party app scripts; a single hostname proves nothing"
+            ]
+          },
+          {
+            "cells": [
+              "Cart and checkout paths",
+              "Add an item to the cart and follow the cart page and checkout link: /cart, /checkouts/ paths or a myshopify.com checkout host",
+              "Likely Shopify checkout",
+              "Custom checkout flows, headless setups and shop-specific routing can switch or mask the path"
+            ]
+          },
+          {
+            "cells": [
+              "Theme and app markup in the page body",
+              "Search the source for theme section wrappers and Shopify app embed scripts near product and cart markup",
+              "Likely a Shopify theme with app embeds",
+              "App embeds are optional and differ from store to store"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "shortlist",
+      "title": "Three ways to build a shortlist",
+      "body": "Start with a question you can answer by opening a page, then narrow to a handful of stores you can compare side by side.",
+      "steps": [
+        {
+          "title": "1. Browse a curated directory by category",
+          "body": "A curated directory groups stores by what they sell so you do not start from a blank search. In this directory the 14 checked stores sit in four categories: Apparel (3), Home (4), Coffee (3) and Beauty (4). Pick the category closest to your question, then read each row's product focus and platform signal before opening the store."
+        },
+        {
+          "title": "2. Check each store's own public pages",
+          "body": "Open candidate stores directly and read their home, product, about, shipping and returns pages. Confirm the product focus and the signals you care about on the live page, not on a screenshot or a memory: view the source, follow the cart and checkout path, and note the URL you checked."
+        },
+        {
+          "title": "3. Filter by product focus",
+          "body": "Search the live directory for a product, a category or a brand, then keep the rows that match your focus. Save the ones worth a second look to your shortlist (stored in your browser) and compare up to three stores at once. Export the shortlist as CSV when you need to share it or keep a record."
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "Verify a signal yourself, with a source link and a check date",
+      "body": "A signal is only useful if the next reader can repeat your check. Record three things for every store you keep: the exact URL you viewed, what you saw there (the asset path, markup or checkout URL), and the date you checked it.\n\nUse the same discipline the directory uses: each row carries a source link and a check date (the current rows were checked on 2026-12-28). Treat an old check as stale when the storefront's theme or URL structure has changed, when the checkout or asset paths no longer match what was recorded, or when no date and source are recorded at all. Re-check the live page before you rely on a signal, and label anything you did not confirm yourself as likely.",
+      "table": {
+        "caption": "What a repeatable verification record keeps",
+        "columns": ["Record", "What to write down", "Example"],
+        "rows": [
+          {
+            "cells": [
+              "Source link",
+              "The exact page or request you looked at",
+              "The store's product page opened in view-source"
+            ]
+          },
+          {
+            "cells": [
+              "Signal observed",
+              "The text or path you matched, quoted as seen",
+              "cdn.shopify.com in an image URL"
+            ]
+          },
+          {
+            "cells": [
+              "Check date",
+              "The day you personally checked it",
+              "2026-12-28"
+            ]
+          },
+          {
+            "cells": [
+              "Staleness trigger",
+              "What would make you re-check",
+              "Theme or checkout path changed"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "closing",
+      "title": "Take your shortlist to the live directory",
+      "body": "The directory is live and runs in your browser: search the 14 checked stores, filter by category or product focus, save a shortlist and compare up to three stores side by side. Each row shows its source link, check date and platform signal labelled likely, so you can repeat any check yourself.",
+      "cta": {
+        "label": "Open the live directory",
+        "href": "/shopify-store-list/#finder"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I confirm a store runs on Shopify from its home page alone?",
+      "answer": "No. Public signals such as cdn.shopify.com asset paths, Shopify theme markup and checkout paths make a Shopify-hosted storefront likely, not confirmed. Weigh several signals together and record the source link and check date."
+    },
+    {
+      "question": "What does “likely” mean on a directory row?",
+      "answer": "Likely means the platform signal was observed on the store's public pages on the row's check date, without an official statement from the store. Themes, apps and custom checkouts can change or hide the same markup, so a row is evidence to repeat, not a guarantee."
+    },
+    {
+      "question": "How do I save and compare stores?",
+      "answer": "Open the live directory linked at the end of this guide: save a store to your shortlist (stored in your browser), then compare up to three stores side by side. Export your shortlist as CSV at any time."
+    }
+  ]
+}

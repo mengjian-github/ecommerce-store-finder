@@ -31,7 +31,8 @@ export default function ShopifyStoreListPage({ content }: { content: PageContent
             Want to know who runs this directory and how each row is checked? Read{" "}
             <a href="/about/">about Ecommerce Store Finder</a>. Looking for named examples grouped by category
             positioning? See{" "}
-            <a href="/ecommerce-store-examples/">14 real ecommerce store examples</a>.
+            <a href="/ecommerce-store-examples/">14 real ecommerce store examples</a>. New to checking storefront
+            signals? See <a href="/how-to-find-shopify-stores/">how to find Shopify stores</a>.
           </p>
           {content.faq?.length ? (
             <section className="copy-faq" aria-labelledby="faq-title">

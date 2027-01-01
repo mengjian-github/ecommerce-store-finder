@@ -204,6 +204,17 @@
       "navLabel": "Store examples",
       "lastModified": "2026-12-28",
       "canonical": "/ecommerce-store-examples/"
+    },
+    {
+      "path": "/how-to-find-shopify-stores/",
+      "contentKey": "how-to-find-shopify-stores",
+      "role": "guide",
+      "title": "How to Find Shopify Stores: Public Signals and Shortlists",
+      "description": "Learn how to find Shopify stores using public signals you can check yourself, three ways to build a shortlist, and how to verify a signal with a source link and check date.",
+      "index": true,
+      "navLabel": "How to find Shopify stores",
+      "lastModified": "2026-12-28",
+      "canonical": "/how-to-find-shopify-stores/"
     }
   ],
   "nav": [
@@ -1536,6 +1547,10 @@
         {
           "label": "Store examples",
           "href": "/ecommerce-store-examples/"
+        },
+        {
+          "label": "How to find Shopify stores",
+          "href": "/how-to-find-shopify-stores/"
         }
       ]
     },

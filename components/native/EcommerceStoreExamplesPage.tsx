@@ -107,7 +107,8 @@ export default function EcommerceStoreExamplesPage({ content }: { content: PageC
           <p className="doc-lead">
             These rows come from the live directory.{" "}
             <a href="/shopify-store-list/">Search the Shopify store list</a> to filter, shortlist and compare the
-            stores yourself.
+            stores yourself. Want to check the platform signals behind each row? Read{" "}
+            <a href="/how-to-find-shopify-stores/">how to find Shopify stores</a>.
           </p>
         </Container>
       </div>
