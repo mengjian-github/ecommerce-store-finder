@@ -10,6 +10,7 @@ import {
   type CategoryFilter,
   type StoreRecord,
 } from "@/lib/store-directory";
+import { VerifiedSamplePanel } from "@/components/ToolResults";
 import type { UiStrings } from "@/lib/ui-strings";
 
 const SHORTLIST_KEY = "esf.shortlist.v1";
@@ -300,6 +301,14 @@ export default function StoreDirectoryTool({
         )}
 
         <p className="dir-count-note">{t.countNote}</p>
+
+        {runState === "success" && (
+          <VerifiedSamplePanel
+            title="Verified store examples"
+            note="These are real, checked rows from our store directory — open each store to verify the result yourself."
+            rows={STORES.filter((row) => row.category === "Coffee")}
+          />
+        )}
       </ToolFrame>
 
       {shortlistRows.length > 0 && (
