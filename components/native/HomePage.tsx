@@ -39,6 +39,9 @@ export default function HomePage({ content }: { content: PageContent }) {
           <Sections sections={sections} t={t} toolHref="/#tool" />
           <div className="home-closing">
             <CtaRow ctas={content.ctas} />
+            <p className="doc-lead">
+              This finder is the compact version; the full <a href="/shopify-store-list/">shopify store list</a> carries every checked row with its source and date.
+            </p>
           </div>
           {content.faq?.length ? (
             <section className="copy-faq" aria-labelledby="faq-title">
