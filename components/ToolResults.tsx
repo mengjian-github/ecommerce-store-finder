@@ -158,3 +158,47 @@ export function ReviewInvitation({ delivery, label, children }: {
     <summary style={{cursor:"pointer"}}>{label}</summary>{children}
   </details>;
 }
+
+export type VerifiedStoreSample = {
+  key: string;
+  name: string;
+  domain: string;
+  category: string;
+  platform: string;
+  sourceUrl: string;
+  checked: string;
+};
+
+// Renders only caller-supplied rows already verified in the site's store
+// directory. Every row links back to the original store so a visitor can
+// re-check the result. No ratings, user counts or promises are invented here.
+export function VerifiedSamplePanel({ title, note, rows }: {
+  title: string;
+  note?: string;
+  rows: readonly VerifiedStoreSample[];
+}) {
+  const list = rows.filter((row, i) =>
+    !!row && typeof row.key === "string" && !!row.key && !!row.name.trim() &&
+    /^https?:\/\//.test(row.sourceUrl) && !!row.checked &&
+    rows.findIndex((x) => x.key === row.key) === i);
+  if (list.length === 0) return null;
+  return (
+    <section style={panel} data-shipsite-verified-samples="" aria-label={title}>
+      <strong>{title}</strong>
+      {usable(note) && <p style={{ margin: 0, opacity: 0.85 }}>{note}</p>}
+      <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 10 }}>
+        {list.map((row) => (
+          <li key={row.key} style={{ ...card, display: "grid", gap: 4 }}>
+            <a href={row.sourceUrl} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600 }}>
+              {row.name} <span aria-hidden="true">↗</span>
+            </a>
+            <span style={{ fontSize: "0.9em", opacity: 0.85, overflowWrap: "anywhere" }}>
+              {row.domain} · {row.category} · {row.platform} ·{" "}
+              <time dateTime={row.checked}>{row.checked}</time>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
