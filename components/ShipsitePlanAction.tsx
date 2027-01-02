@@ -41,7 +41,13 @@ function matches(link: HTMLAnchorElement, plan: string, offer: string | null): b
   return (offer === null || ids.length > 0) && ids.every((id) => id === (offer ?? plan));
 }
 
-export function ShipsitePlanAction({ children }: { children: ReactNode }) {
+export function ShipsitePlanAction({ children, faq, faqHeading }: {
+  children: ReactNode;
+  /** Refund and cancellation terms as questions, from the site's confirmed wording; nothing renders without items. */
+  faq?: readonly { question: string; answer: string }[];
+  /** The FAQ's own heading, only shown when faq has items. */
+  faqHeading?: string;
+}) {
   const action = useRef<HTMLDivElement>(null);
   const [hint, setHint] = useState("");
   useEffect(() => {
@@ -71,5 +77,18 @@ export function ShipsitePlanAction({ children }: { children: ReactNode }) {
   return <div className="ss-plan-action" ref={action}>
     {hint ? <p data-shipsite-checkout-retry="" role="status" className="ss-plan-terms">{hint}</p> : null}
     {children}
+    {faq?.length ? (
+      <div className="ss-faq ss-plan-faq">
+        {faqHeading?.trim() ? <h4 className="ss-plan-faq-heading">{faqHeading}</h4> : null}
+        {faq.map((item) =>
+          item?.question?.trim() && item?.answer?.trim() ? (
+            <details key={item.question} className="ss-faq-item">
+              <summary>{item.question}</summary>
+              <p className="ss-faq-answer">{item.answer}</p>
+            </details>
+          ) : null,
+        )}
+      </div>
+    ) : null}
   </div>;
 }

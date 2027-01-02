@@ -55,6 +55,9 @@ export type PaywallOffer = {
 
 export type PaywallExperiment = { id: string; variant: string };
 
+/** One refund or cancellation answer, worded exactly as the pricing contract states it. */
+export type PaywallFaqItem = { question: string; answer: string };
+
 type Marks = {
   /** The funnel's variant tag (data-shipsite-variant); left out unless given. */
   variant?: string;
@@ -192,6 +195,7 @@ const look = {
   fact: { display: "grid", gridTemplateColumns: "minmax(0, 1fr) auto", alignItems: "center", columnGap: "12px", rowGap: "4px" },
   factName: { margin: 0, fontWeight: 600 },
   factValue: { margin: 0, fontVariantNumeric: "tabular-nums", fontWeight: 700 },
+  faqHeading: { margin: 0, fontSize: "1rem", lineHeight: 1.3, fontWeight: 700 },
   track: { gridColumn: "1 / -1", height: "6px", borderRadius: "999px", background: "var(--line, rgba(127, 127, 127, 0.25))", overflow: "hidden" },
   sheet: { position: "fixed", insetInline: 0, bottom: 0, zIndex: 60, boxSizing: "border-box", display: "grid", gap: "8px", padding: "16px 16px calc(16px + env(safe-area-inset-bottom, 0px))", background: "var(--surface, Canvas)", color: "var(--text, CanvasText)", borderTop: "1px solid var(--line, rgba(127, 127, 127, 0.35))", borderRadius: "var(--radius, 16px) var(--radius, 16px) 0 0", boxShadow: "0 -8px 32px rgba(0, 0, 0, 0.18)", overflowY: "auto", outline: "none" },
   line: { margin: 0, display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "4px 12px", fontSize: "0.875rem", color: "var(--text-muted, inherit)" },
@@ -226,6 +230,25 @@ function Checkout({ moment, offer, marks }: { moment: PaywallMoment; offer: Payw
   );
 }
 
+// ---- PlanFaq ----
+
+/** Refund and cancellation terms as a question list, shown under the plan's invitation. Every word is a prop. */
+export function PlanFaq({ heading, items }: { heading?: string; items: readonly PaywallFaqItem[] }) {
+  const shown = (Array.isArray(items) ? items : []).filter((item) => item?.question?.trim() && item?.answer?.trim());
+  if (!shown.length) return null;
+  return (
+    <div className="ss-faq">
+      {heading?.trim() ? <h4 style={look.faqHeading}>{heading}</h4> : null}
+      {shown.map((item) => (
+        <details key={item.question} className="ss-faq-item">
+          <summary>{item.question}</summary>
+          <p className="ss-faq-answer">{item.answer}</p>
+        </details>
+      ))}
+    </div>
+  );
+}
+
 // ---- OfferCard ----
 
 export type OfferCardProps = Marks & {
@@ -238,10 +261,14 @@ export type OfferCardProps = Marks & {
   bullets: readonly string[];
   /** The free path that still works (one secondary line). */
   workaround?: string | null;
+  /** Refund and cancellation terms as questions, shown under the plan's invitation; nothing renders without items. */
+  faq?: readonly PaywallFaqItem[];
+  /** The FAQ's own heading ("Refunds and cancellation"), only shown when faq has items. */
+  faqHeading?: string;
   headingLevel?: HeadingLevel;
 };
 
-export function OfferCard({ moment = "result", offer: source, title, bullets, workaround, headingLevel = 3, ...marks }: OfferCardProps) {
+export function OfferCard({ moment = "result", offer: source, title, bullets, workaround, faq, faqHeading, headingLevel = 3, ...marks }: OfferCardProps) {
   const offer = checkoutOffer(source);
   const mine = useMomentSlot(moment, marks.experiment, !!offer && !!title?.trim());
   const titleId = useTitleId();
@@ -252,6 +279,7 @@ export function OfferCard({ moment = "result", offer: source, title, bullets, wo
       <Title level={headingLevel} id={titleId}>{title}</Title>
       {shown.length ? <ul style={look.list}>{shown.map((line) => <li key={line}>{line}</li>)}</ul> : null}
       <Checkout moment={moment} offer={offer} marks={marks} />
+      <PlanFaq heading={faqHeading} items={faq ?? []} />
       {workaround?.trim() ? <p style={look.aside}>{workaround}</p> : null}
     </section>
   );
