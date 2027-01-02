@@ -47,7 +47,8 @@ export default function HowToFindShopifyStoresPage({ content }: { content: PageC
           <p className="doc-lead">
             Looking for named stores grouped by category positioning? See{" "}
             <a href="/ecommerce-store-examples/">14 real ecommerce store examples</a>. To read how each
-            row is checked, see <a href="/about/">about Ecommerce Store Finder</a>.
+            row is checked, see <a href="/about/">about Ecommerce Store Finder</a>. Browse the full{" "}
+            <a href="/shopify-store-list/">shopify store list</a> to filter and compare stores yourself.
           </p>
         </Container>
       </div>
